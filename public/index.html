@@ -3,11 +3,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Shaynly - Strategic Business Marketing, Management &amp; Client Tools</title>
-  <meta name="description" content="Evidence-based business marketing frameworks, management systems, and 100+ free client-side browser tools for creators and developers.">
+  <title>Shaynly — Strategic Business Marketing, Management &amp; 108+ Free Tools</title>
+  <meta name="description" content="Explore 243 evidence-based marketing, management, AI technology, and developer playbooks plus 108 free client-side browser tools—organized in a fast two-click directory.">
   <link rel="canonical" href="https://shaynly.com/">
 
-  <!-- Site Icons & Favicon (SEO / Google Search / Apple Touch) -->
+  <!-- Site Icons & Favicon -->
   <link rel="icon" type="image/x-icon" href="/favicon.ico">
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="/assets/images/favicon-16x16.png">
@@ -15,7 +15,12 @@
   <link rel="manifest" href="/site.webmanifest">
   <meta name="apple-mobile-web-app-title" content="Shaynly">
   <meta name="application-name" content="Shaynly">
-  <meta name="robots" content="index, follow">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Karla:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,500;6..72,600;6..72,700&family=Spline+Sans+Mono:wght@500;600&display=swap" rel="stylesheet">
 
   <!-- Cloudflare Speculation Rules -->
   <script type="speculationrules">
@@ -23,23 +28,121 @@
     "prerender": [
       {
         "source": "list",
-        "urls": ["/", "/category/marketing/", "/category/management/", "/category/technology/", "/category/resources/", "/tools/"],
+        "urls": ["/", "/category/marketing/", "/category/management/", "/category/technology/", "/category/resources/", "/tools/", "/site-map/"],
         "eagerness": "moderate"
       }
     ]
   }
   </script>
 
-  <!-- Open Graph -->
+  <!-- Open Graph / AEO -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Shaynly">
   <meta property="og:url" content="https://shaynly.com/">
-  <meta property="og:title" content="Shaynly - Strategic Business Marketing, Management &amp; Client Tools">
-  <meta property="og:description" content="Evidence-based business marketing frameworks, management systems, and 100+ free client-side browser tools.">
+  <meta property="og:title" content="Shaynly — Strategic Business Marketing, Management &amp; 108+ Free Tools">
+  <meta property="og:description" content="Explore 243 evidence-based marketing, management, AI technology, and developer playbooks plus 108 free client-side browser tools.">
   <meta property="og:image" content="https://shaynly.com/assets/images/shaynly-og.png">
+  <meta property="og:image:secure_url" content="https://shaynly.com/assets/images/shaynly-og.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="675">
   <meta property="og:image:type" content="image/png">
+  <meta property="og:image:alt" content="Shaynly Strategic Business Playbooks and Free Browser Tools">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Shaynly — Strategic Business Marketing, Management &amp; 108+ Free Tools">
+  <meta name="twitter:description" content="Evidence-based business marketing, management, AI playbooks (243 guides) and 108 client-side browser tools in two clicks.">
+  <meta name="twitter:image" content="https://shaynly.com/assets/images/shaynly-og.png">
+
+  <!-- Schema.org JSON-LD Graph -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://shaynly.com/#organization",
+        "name": "Shaynly",
+        "url": "https://shaynly.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://shaynly.com/assets/images/logo.png"
+        },
+        "founder": {
+          "@type": "Person",
+          "name": "Sivanandan N",
+          "jobTitle": "Founder & Growth Strategist",
+          "url": "https://shaynly.com/about-us/",
+          "sameAs": [
+            "https://www.linkedin.com/in/sivanandan-n-shaynly/",
+            "https://shaynly.com/about-us/"
+          ]
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://shaynly.com/#website",
+        "url": "https://shaynly.com/",
+        "name": "Shaynly",
+        "description": "Strategic Business Marketing, Management, AI Technology & Free Browser Tools",
+        "publisher": { "@id": "https://shaynly.com/#organization" },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": "https://shaynly.com/?q={search_term_string}#site-explorer",
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "CollectionPage",
+        "@id": "https://shaynly.com/#homepage",
+        "url": "https://shaynly.com/",
+        "name": "Shaynly Complete Hub — All Guides & Tools",
+        "isPartOf": { "@id": "https://shaynly.com/#website" },
+        "about": { "@id": "https://shaynly.com/#organization" }
+      },
+      {
+        "@type": "ItemList",
+        "name": "Shaynly Primary Hubs",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Digital Marketing & SEO (59 Guides)", "url": "https://shaynly.com/category/marketing/" },
+          { "@type": "ListItem", "position": 2, "name": "Business Management (65 Guides)", "url": "https://shaynly.com/category/management/" },
+          { "@type": "ListItem", "position": 3, "name": "Technology & AI (52 Guides)", "url": "https://shaynly.com/category/technology/" },
+          { "@type": "ListItem", "position": 4, "name": "Design & Developer Resources (67 Guides)", "url": "https://shaynly.com/category/resources/" },
+          { "@type": "ListItem", "position": 5, "name": "Free Client-Side Browser Tools (108 Tools)", "url": "https://shaynly.com/tools/" }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How can I reach any article or tool on Shaynly within two clicks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Use the Two-Click Full Site Explorer on this homepage: click any category tab (Marketing, Management, Technology, Resources, or Browser Tools) or search by keyword, then click directly into any of the 243 guides and 108 tools."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do Shaynly browser tools upload my data to external servers?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Shaynly's 108 client-side calculators, generators, and studio utilities run locally inside your browser using HTML5 Canvas, CSS, and JavaScript."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Who writes and maintains the guides on Shaynly?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Shaynly is published and managed by Founder & Growth Strategist Sivanandan N, focusing on Search & AI visibility (SEO & AEO), Lean Six Sigma business operations, and modern web engineering."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
 
   <!-- Google AdSense -->
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2218316924082551" crossorigin="anonymous"></script>
@@ -53,145 +156,527 @@
     gtag('config', 'G-SW10LSENP0', { link_ad_clicks: true, send_page_view: true });
   </script>
 
-  <link rel="stylesheet" href="/assets/css/style.css">
   <style>
-    .hero-banner {
-      background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
-      color: #ffffff;
-      padding: 60px 20px;
-      text-align: center;
-      border-radius: 12px;
-      margin-bottom: 36px;
+    /* Shaynly Homepage — Sage Organic Atelier Edition */
+    :root {
+      color-scheme: light;
+      --bg-canvas:#f3f1ea; --bg-surface:#fdfcf8; --bg-subtle:#f8f6ef; --bg-muted:#eeebe0;
+      --ink-1:#1f2a22; --ink-2:#3f4d43; --ink-3:#6b786e; --ink-4:#9aa59c;
+      --line-light:#e3e0d3; --line-medium:#cfcbba; --line-strong:#a6a38f; --line-dark:rgba(244,241,230,.14);
+      --accent:#3f6b4f; --accent-hover:#2f5340; --accent-soft:#e9f1ea; --accent-border:#bcd5c3; --accent-2:#c9a227; --on-accent:#ffffff;
+      --focus-ring:rgba(63,107,79,.22);
+      --body-bg:radial-gradient(880px 420px at 0% -90px, rgba(201,162,39,.15), transparent 70%), radial-gradient(640px 360px at 100% 80px, rgba(63,107,79,.08), transparent 70%), #f3f1ea;
+      --header-bg:rgba(253,252,248,.92);
+      --hero-bg:radial-gradient(560px 280px at 96% 0%, rgba(201,162,39,.26), transparent 68%), radial-gradient(400px 240px at 8% 100%, rgba(16,185,129,.14), transparent 65%), linear-gradient(135deg,#183024,#254534);
+      --hero-ink:#f4f1e6; --hero-sub:#bfd0c3; --hero-border:#2d4f3d;
+      --hero-badge-bg:rgba(201,162,39,.16); --hero-badge-bd:rgba(201,162,39,.45); --hero-badge-ink:#ecd06f;
+      --btn-dark-bg:#1c3528; --btn-dark-fg:#f4f1e6; --btn-dark-hover:#294938;
+      --btn-primary-bg:#3f6b4f; --btn-primary-hover:#2f5340;
+      --footer-bg:#14241b; --footer-ink:#f4f1e6; --footer-ink-2:#9db0a2;
+      --font-display:"Newsreader",Georgia,serif; --font-body:"Karla",-apple-system,BlinkMacSystemFont,sans-serif; --font-mono:"Spline Sans Mono",ui-monospace,Menlo,monospace;
+      --max-w:1280px; --gutter-outer:16px; --grid-gap:22px; --card-pad:20px; --control-h:46px;
+      --r-xs:10px; --r-sm:14px; --r-md:20px; --r-lg:28px;
+      --shadow-panel:0 1px 2px rgba(31,42,34,.04),0 14px 28px -20px rgba(31,58,43,.28);
+      --shadow-pop:0 18px 34px -14px rgba(31,58,43,.25);
     }
-    .hero-banner h1 {
-      font-size: 38px;
-      font-weight: 800;
-      margin-bottom: 16px;
-      color: #ffffff;
-      letter-spacing: -0.5px;
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; max-width: 100%; overflow-x: clip; -webkit-text-size-adjust: 100%; }
+    body {
+      font-family: var(--font-body); font-size: 15.5px; line-height: 1.64; color: var(--ink-1);
+      background: var(--body-bg); background-color: var(--bg-canvas); min-height: 100vh;
+      -webkit-font-smoothing: antialiased; font-variant-numeric: tabular-nums; max-width: 100%; overflow-x: clip;
     }
-    .hero-banner p {
-      font-size: 18px;
-      max-width: 650px;
-      margin: 0 auto 28px;
-      color: #94a3b8;
-      line-height: 1.6;
+
+    img, svg { display: block; max-width: 100%; }
+    button, input, select, a, summary { font-family: inherit; }
+    a, button, summary { cursor: pointer; -webkit-tap-highlight-color: transparent; }
+    a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, summary:focus-visible {
+      outline: none; border-color: var(--accent) !important; box-shadow: 0 0 0 3px var(--focus-ring);
     }
-    .cat-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-      gap: 16px;
-      margin-bottom: 40px;
+
+    .container {
+      width: 100%; max-width: var(--max-w); margin: 0 auto;
+      padding: 0 max(var(--gutter-outer), env(safe-area-inset-left)) 0 max(var(--gutter-outer), env(safe-area-inset-right));
     }
-    .cat-card {
-      background: #ffffff;
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 24px;
-      text-decoration: none;
-      color: inherit;
-      transition: all 0.2s ease;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
+
+    /* ---------- Header ---------- */
+    .header {
+      position: relative; width: 100%; z-index: 1000;
+      background: var(--header-bg); backdrop-filter: blur(14px) saturate(160%); -webkit-backdrop-filter: blur(14px) saturate(160%);
+      border-bottom: 1px solid var(--line-light);
     }
-    .cat-card:hover {
-      border-color: var(--primary);
-      transform: translateY(-2px);
-      box-shadow: 0 4px 12px rgba(37,99,235,0.08);
+    .header-inner { display: flex; align-items: center; justify-content: space-between; height: 64px; gap: 16px; position: relative; }
+    .brand { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; height: 40px; flex-shrink: 0; }
+    .brand-logo { height: 24px; width: auto; }
+    .brand-name { font-family: var(--font-display); font-size: 21px; font-weight: 700; letter-spacing: -0.02em; color: var(--ink-1); line-height: 1; }
+    .brand-tag {
+      display: none; align-items: center; height: 22px; padding: 0 9px; border-radius: 999px;
+      font-family: var(--font-mono); font-size: 10px; font-weight: 600;
+      color: var(--accent); background: var(--accent-soft); border: 1px solid var(--accent-border); white-space: nowrap;
     }
-    .cat-card h3 {
-      font-size: 18px;
-      font-weight: 700;
-      color: var(--slate-900);
-      margin-bottom: 8px;
+    .mobile-controls { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+    .mobile-tools-pill {
+      display: inline-flex; align-items: center; justify-content: center; height: 38px; padding: 0 13px; border-radius: 999px;
+      background: var(--btn-dark-bg); color: var(--btn-dark-fg); font-size: 12px; font-weight: 700; text-decoration: none;
     }
-    .cat-card p {
-      font-size: 13px;
-      color: var(--text-muted);
-      line-height: 1.5;
-      margin-bottom: 12px;
+    .menu-toggle {
+      display: inline-flex; align-items: center; justify-content: center; width: 42px; height: 42px;
+      border-radius: var(--r-xs); border: 1px solid var(--line-medium); background: var(--bg-surface); color: var(--ink-1);
     }
-    .cat-card span.count {
-      font-size: 12px;
-      font-weight: 700;
-      color: var(--primary);
+    .menu-toggle svg { width: 18px; height: 18px; }
+    .menu-toggle .icon-close { display: none; }
+    .menu-toggle[aria-expanded="true"] .icon-open { display: none; }
+    .menu-toggle[aria-expanded="true"] .icon-close { display: block; }
+    .nav-links {
+      display: none; position: absolute; top: calc(100% + 1px);
+      left: calc(var(--gutter-outer) * -1); right: calc(var(--gutter-outer) * -1);
+      background: var(--bg-surface); border-bottom: 1px solid var(--line-medium);
+      box-shadow: var(--shadow-pop); padding: 12px var(--gutter-outer) 16px; flex-direction: column; gap: 4px; z-index: 999;
     }
-    .card-footer {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      margin-top: 12px;
-      font-size: 12px;
-      color: var(--text-muted);
+    .nav-links.is-open { display: flex; }
+    .nav-links a { display: flex; align-items: center; height: 42px; padding: 0 12px; border-radius: var(--r-xs); text-decoration: none; font-size: 14px; font-weight: 600; color: var(--ink-2); }
+    .nav-links a:hover { background: var(--bg-muted); color: var(--ink-1); }
+    .nav-links .nav-btn { justify-content: center; margin-top: 6px; height: 42px; padding: 0 16px; background: var(--btn-dark-bg); color: var(--btn-dark-fg); border-radius: 999px; font-size: 13px; font-weight: 700; }
+    .nav-links .nav-btn:hover { background: var(--accent); color: var(--on-accent); }
+
+    /* ---------- Hero & Command Bar ---------- */
+    .main-wrap { padding: 24px 0 72px; }
+    .hero-panel {
+      position: relative; overflow: hidden; background: var(--hero-bg); color: var(--hero-ink);
+      border-radius: var(--r-lg); padding: 28px var(--card-pad);
+      margin-bottom: 24px; border: 1px solid var(--hero-border); box-shadow: var(--shadow-panel);
+      display: flex; flex-direction: column; gap: 18px;
+    }
+    .hero-badges { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+    .hero-badge, .live-pill {
+      display: inline-flex; align-items: center; height: 24px; padding: 0 11px;
+      border-radius: 999px; font-family: var(--font-mono); font-size: 10.5px; font-weight: 600; letter-spacing: 0.04em;
+    }
+    .hero-badge { background: var(--hero-badge-bg); border: 1px solid var(--hero-badge-bd); color: var(--hero-badge-ink); text-transform: uppercase; }
+    .live-pill { gap: 6px; color: #a7f3d0; background: rgba(22, 163, 74, 0.18); border: 1px solid rgba(167, 243, 208, 0.28); }
+    .live-dot { width: 6px; height: 6px; border-radius: 50%; background: #4ade80; }
+    .hero-title {
+      font-family: var(--font-display); font-size: clamp(28px, 5.2vw, 44px); font-weight: 600;
+      line-height: 1.09; letter-spacing: -0.022em; color: var(--hero-ink); max-width: 24ch;
+    }
+    .hero-sub { font-size: 15.5px; line-height: 1.62; color: var(--hero-sub); max-width: 68ch; }
+
+    /* Command Search Box inside Hero */
+    .command-bar {
+      display: flex; flex-direction: column; gap: 10px;
+      background: rgba(253, 252, 248, 0.08); border: 1px solid rgba(244, 241, 230, 0.22);
+      border-radius: var(--r-md); padding: 12px;
+    }
+    .command-input-row {
+      display: flex; align-items: center; gap: 10px; background: var(--bg-surface);
+      border-radius: var(--r-sm); padding: 4px 6px 4px 14px; border: 1px solid transparent;
+    }
+    .command-input-row:focus-within { border-color: var(--accent-2); box-shadow: 0 0 0 3px rgba(201,162,39,.25); }
+    .command-input-row svg { width: 18px; height: 18px; color: var(--ink-3); flex-shrink: 0; }
+    .command-input {
+      flex: 1; min-width: 0; height: 40px; border: none; background: transparent;
+      color: var(--ink-1); font-size: 15px; font-weight: 500; outline: none;
+    }
+    .command-input::placeholder { color: var(--ink-3); }
+    .command-jump-btn {
+      height: 38px; padding: 0 16px; border-radius: 999px; border: none;
+      background: var(--btn-primary-bg); color: var(--on-accent); font-size: 12.5px; font-weight: 700; white-space: nowrap;
+    }
+    .command-jump-btn:hover { background: var(--btn-primary-hover); }
+
+    .quick-pills { display: flex; flex-wrap: wrap; align-items: center; gap: 7px; }
+    .quick-pill {
+      height: 30px; padding: 0 12px; border-radius: 999px; border: 1px solid rgba(244,241,230,.24);
+      background: rgba(20, 36, 27, 0.55); color: var(--hero-ink); font-size: 12px; font-weight: 600;
+      transition: all .15s ease; text-decoration: none; display: inline-flex; align-items: center; gap: 5px;
+    }
+    .quick-pill:hover { background: var(--accent-2); color: #14241b; border-color: var(--accent-2); }
+    .quick-pill-count { font-family: var(--font-mono); font-size: 10.5px; opacity: 0.85; }
+
+    /* ---------- Section Headings ---------- */
+    .sec-head {
+      display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 10px;
+      margin: 34px 0 16px;
+    }
+    .sec-title {
+      font-family: var(--font-display); font-size: clamp(22px, 4vw, 28px); font-weight: 600;
+      letter-spacing: -0.015em; color: var(--ink-1); line-height: 1.2;
+    }
+    .sec-sub { font-size: 14px; color: var(--ink-3); }
+    .sec-link {
+      font-family: var(--font-mono); font-size: 12px; font-weight: 600; color: var(--accent);
+      text-decoration: none; white-space: nowrap;
+    }
+    .sec-link:hover { text-decoration: underline; }
+
+    /* ---------- Knowledge & Tool Hubs (Click 1) ---------- */
+    .hub-grid {
+      display: grid; grid-template-columns: 1fr; gap: 14px; margin-bottom: 26px;
+    }
+    .hub-card {
+      background: var(--bg-surface); border: 1px solid var(--line-light); border-radius: var(--r-md);
+      padding: 18px; box-shadow: var(--shadow-panel);
+      display: flex; flex-direction: column; justify-content: space-between; gap: 14px;
+      transition: border-color .15s ease, transform .15s ease;
+    }
+    .hub-card:hover { border-color: var(--accent-border); transform: translateY(-2px); }
+    .hub-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+    .hub-kicker {
+      font-family: var(--font-mono); font-size: 10.5px; font-weight: 600; text-transform: uppercase;
+      padding: 3px 9px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); border: 1px solid var(--accent-border);
+    }
+    .hub-count { font-family: var(--font-mono); font-size: 12px; font-weight: 700; color: var(--ink-2); }
+    .hub-title { font-family: var(--font-display); font-size: 19px; font-weight: 600; color: var(--ink-1); line-height: 1.25; }
+    .hub-desc { font-size: 13.5px; color: var(--ink-2); line-height: 1.55; }
+    .hub-actions { display: flex; align-items: center; gap: 8px; padding-top: 8px; border-top: 1px solid var(--line-light); }
+    .hub-open-btn {
+      flex: 1; height: 34px; padding: 0 12px; border-radius: 999px; border: none;
+      background: var(--btn-dark-bg); color: var(--btn-dark-fg); font-size: 12px; font-weight: 700;
+    }
+    .hub-open-btn:hover { background: var(--accent); }
+    .hub-ext-link {
+      height: 34px; padding: 0 11px; border-radius: 999px; border: 1px solid var(--line-medium);
+      background: var(--bg-subtle); color: var(--ink-2); font-size: 12px; font-weight: 700;
+      display: inline-flex; align-items: center; text-decoration: none;
+    }
+    .hub-ext-link:hover { border-color: var(--accent); color: var(--accent); }
+
+    /* ---------- AdSense Safe Container ---------- */
+    .ad-slot-wrap {
+      background: var(--bg-surface); border: 1px solid var(--line-light); border-radius: var(--r-md);
+      padding: 12px 16px; margin: 26px 0; text-align: center; min-height: 112px;
+      display: flex; flex-direction: column; justify-content: center;
+    }
+    .ad-label {
+      font-family: var(--font-mono); font-size: 10px; font-weight: 600; letter-spacing: 0.08em;
+      text-transform: uppercase; color: var(--ink-4); margin-bottom: 6px;
+    }
+
+    /* ---------- Two-Click Complete Site Explorer ---------- */
+    .explorer-card {
+      background: var(--bg-surface); border: 1px solid var(--line-light); border-radius: var(--r-lg);
+      padding: 20px var(--card-pad); box-shadow: var(--shadow-panel); margin-bottom: 30px;
+      display: flex; flex-direction: column; gap: 16px;
+    }
+    .explorer-top {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;
+      padding-bottom: 14px; border-bottom: 1px solid var(--line-light);
+    }
+    .explorer-tabs { display: flex; flex-wrap: wrap; gap: 7px; }
+    .tab-btn {
+      height: 36px; padding: 0 14px; border-radius: 999px; border: 1px solid var(--line-medium);
+      background: var(--bg-subtle); color: var(--ink-2); font-size: 12.5px; font-weight: 700;
+      display: inline-flex; align-items: center; gap: 6px; transition: all .15s ease;
+    }
+    .tab-btn:hover { border-color: var(--accent); color: var(--accent); }
+    .tab-btn.is-active { background: var(--btn-dark-bg); border-color: var(--btn-dark-bg); color: var(--btn-dark-fg); }
+    .tab-count {
+      font-family: var(--font-mono); font-size: 10.5px; padding: 1px 6px; border-radius: 999px;
+      background: rgba(255,255,255,.14);
+    }
+    .tab-btn:not(.is-active) .tab-count { background: var(--bg-muted); color: var(--ink-3); }
+
+    .explorer-toolbar {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px;
+    }
+    .explorer-filter-input {
+      flex: 1; min-width: 220px; height: 40px; padding: 0 14px; border-radius: var(--r-xs);
+      border: 1px solid var(--line-medium); background: var(--bg-subtle); color: var(--ink-1);
+      font-size: 14px; font-weight: 500;
+    }
+    .explorer-filter-input:focus { background: var(--bg-surface); border-color: var(--accent); }
+    .explorer-meta { font-family: var(--font-mono); font-size: 11.5px; color: var(--ink-3); }
+
+    .subfilter-row { display: flex; flex-wrap: wrap; gap: 6px; }
+    .subfilter-btn {
+      height: 28px; padding: 0 11px; border-radius: 999px; border: 1px solid var(--line-light);
+      background: var(--bg-subtle); color: var(--ink-2); font-size: 11.5px; font-weight: 600;
+    }
+    .subfilter-btn.is-active { background: var(--accent-soft); border-color: var(--accent-border); color: var(--accent); }
+
+    .directory-grid {
+      display: grid; grid-template-columns: 1fr; gap: 8px;
+      max-height: 540px; overflow-y: auto; padding-right: 4px;
+    }
+    .dir-item {
+      display: flex; align-items: center; justify-content: space-between; gap: 12px;
+      padding: 11px 14px; border-radius: var(--r-sm); border: 1px solid var(--line-light);
+      background: var(--bg-subtle); text-decoration: none; color: inherit;
+      transition: border-color .15s ease, background-color .15s ease;
+    }
+    .dir-item:hover { border-color: var(--accent); background: var(--bg-surface); }
+    .dir-item-main { min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+    .dir-item-title { font-size: 14px; font-weight: 700; color: var(--ink-1); line-height: 1.32; }
+    .dir-item-meta { font-family: var(--font-mono); font-size: 11px; color: var(--ink-3); }
+    .dir-item-arrow {
+      font-family: var(--font-mono); font-size: 12px; font-weight: 700; color: var(--accent);
+      flex-shrink: 0;
+    }
+
+    /* ---------- Featured Guides Grid ---------- */
+    .cards-grid { display: grid; grid-template-columns: 1fr; gap: 18px; margin-bottom: 30px; }
+    .guide-card {
+      background: var(--bg-surface); border: 1px solid var(--line-light); border-radius: var(--r-md);
+      padding: 16px; box-shadow: var(--shadow-panel); text-decoration: none; color: inherit;
+      display: flex; flex-direction: column; gap: 10px;
+      transition: border-color .15s ease, transform .15s ease;
+    }
+    .guide-card:hover { border-color: var(--accent-border); transform: translateY(-2px); }
+    .guide-img { width: 100%; height: 176px; object-fit: cover; border-radius: var(--r-sm); background: var(--bg-muted); }
+    .guide-cat {
+      align-self: flex-start; font-family: var(--font-mono); font-size: 10.5px; font-weight: 600;
+      text-transform: uppercase; padding: 2px 9px; border-radius: 999px;
+      background: var(--accent-soft); color: var(--accent); border: 1px solid var(--accent-border);
+    }
+    .guide-title { font-family: var(--font-display); font-size: 18px; font-weight: 600; color: var(--ink-1); line-height: 1.28; }
+    .guide-desc { font-size: 13.5px; color: var(--ink-2); line-height: 1.55; flex: 1; }
+    .guide-foot {
+      display: flex; align-items: center; justify-content: space-between; padding-top: 8px;
+      border-top: 1px solid var(--line-light); font-family: var(--font-mono); font-size: 11.5px; color: var(--ink-3);
+    }
+    .guide-foot span:last-child { color: var(--accent); font-weight: 700; }
+
+    /* ---------- Flagship Tools Grid ---------- */
+    .tools-spot-grid { display: grid; grid-template-columns: 1fr; gap: 12px; margin-bottom: 30px; }
+    .tool-spot {
+      display: flex; align-items: center; gap: 12px; padding: 14px; border-radius: var(--r-md);
+      background: var(--bg-surface); border: 1px solid var(--line-light); box-shadow: var(--shadow-panel);
+      text-decoration: none; color: inherit; transition: border-color .15s ease, transform .15s ease;
+    }
+    .tool-spot:hover { border-color: var(--accent); transform: translateY(-1px); }
+    .tool-spot-icon {
+      width: 40px; height: 40px; border-radius: var(--r-xs); background: var(--accent-soft);
+      border: 1px solid var(--accent-border); display: inline-flex; align-items: center; justify-content: center;
+      font-family: var(--font-mono); font-size: 11px; font-weight: 700; color: var(--accent); flex-shrink: 0;
+    }
+    .tool-spot-name { display: block; font-size: 14.5px; font-weight: 700; color: var(--ink-1); line-height: 1.25; }
+    .tool-spot-sub { display: block; font-size: 12px; color: var(--ink-3); margin-top: 2px; }
+
+    /* ---------- Editorial Authority + FAQ ---------- */
+    .trust-grid { display: grid; grid-template-columns: 1fr; gap: var(--grid-gap); margin-top: 10px; }
+    .trust-card {
+      background: var(--bg-surface); border: 1px solid var(--line-light); border-radius: var(--r-md);
+      padding: 24px var(--card-pad); box-shadow: var(--shadow-panel);
+    }
+    .trust-card h2 {
+      font-family: var(--font-display); font-size: 22px; font-weight: 600; color: var(--ink-1);
+      margin-bottom: 12px; padding-bottom: 10px; border-bottom: 1px solid var(--line-light);
+    }
+    .trust-card p { font-size: 15px; line-height: 1.72; color: var(--ink-2); margin-bottom: 12px; }
+    .faq-list { display: flex; flex-direction: column; gap: 8px; }
+    .faq-item { background: var(--bg-subtle); border: 1px solid var(--line-light); border-radius: var(--r-sm); overflow: hidden; }
+    .faq-item[open] { background: var(--bg-surface); border-color: var(--accent-border); }
+    .faq-item summary {
+      list-style: none; padding: 13px 16px; display: flex; align-items: center; justify-content: space-between; gap: 12px;
+      font-family: var(--font-display); font-size: 15px; font-weight: 600; color: var(--ink-1);
+    }
+    .faq-item summary::-webkit-details-marker { display: none; }
+    .faq-plus { width: 22px; height: 22px; border-radius: 50%; background: var(--bg-surface); border: 1px solid var(--line-medium); display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; transition: transform .15s ease; }
+    .faq-item[open] .faq-plus { transform: rotate(45deg); background: var(--btn-dark-bg); border-color: var(--btn-dark-bg); color: var(--btn-dark-fg); }
+    .faq-answer { padding: 0 16px 14px; font-size: 14px; color: var(--ink-2); line-height: 1.65; }
+
+    /* ---------- Footer ---------- */
+    .footer { background: var(--footer-bg); color: var(--footer-ink-2); padding: 48px 0 calc(28px + env(safe-area-inset-bottom)); border-top: 1px solid var(--line-dark); }
+    .footer-grid { display: grid; grid-template-columns: 1fr; gap: 32px; padding-bottom: 32px; border-bottom: 1px solid var(--line-dark); }
+    .footer h4 { font-family: var(--font-body); color: var(--footer-ink); font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: .1em; margin-bottom: 14px; }
+    .footer p { font-size: 13.5px; line-height: 1.65; color: var(--footer-ink-2); }
+    .footer ul { list-style: none; display: flex; flex-direction: column; gap: 8px; }
+    .footer ul a { color: var(--footer-ink-2); text-decoration: none; font-size: 13.5px; }
+    .footer ul a:hover { color: var(--footer-ink); }
+    .footer-bottom { margin-top: 22px; text-align: center; font-family: var(--font-mono); font-size: 12px; color: var(--ink-4); }
+
+    @media (min-width: 560px) {
+      .brand-tag { display: inline-flex; }
+      .hub-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .tools-spot-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .directory-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (min-width: 768px) {
+      :root { --gutter-outer: 24px; --card-pad: 24px; }
+      .hero-panel { padding: 36px 32px; }
+      .cards-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .tools-spot-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .footer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (min-width: 860px) {
+      .header { position: sticky; top: 0; }
+      .mobile-controls { display: none; }
+      .nav-links {
+        display: flex !important; position: static; flex-direction: row; align-items: center;
+        background: transparent; border: none; box-shadow: none; padding: 0; gap: 20px; left: auto; right: auto;
+      }
+      .nav-links a { height: 36px; padding: 0 4px; font-size: 13.5px; }
+      .nav-links a:hover { background: transparent; color: var(--ink-1); }
+      .nav-links .nav-btn { margin-top: 0; height: 36px; padding: 0 14px; font-size: 13px; }
+    }
+    @media (min-width: 1024px) {
+      :root { --gutter-outer: 32px; --grid-gap: 24px; }
+      .hub-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+      .cards-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .tools-spot-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+      .trust-grid { grid-template-columns: 1fr 1.2fr; }
+      .footer-grid { grid-template-columns: 4fr 2.66fr 2.66fr 2.66fr; gap: var(--grid-gap); }
     }
   </style>
 </head>
 <body>
-  <!-- Global Shaynly Header -->
   <header class="header">
-    <div class="header-wrap">
-      <a href="/" class="logo-area">
-        <img src="/assets/images/logo.png" alt="Shaynly Logo" class="logo-img" onerror="this.style.display='none'">
-        <span class="logo-text">Shaynly</span>
-        <span class="logo-tag">Business &amp; Tools</span>
+    <div class="container header-inner">
+      <a href="/" class="brand">
+        <img src="/assets/images/logo.png" alt="Shaynly Logo" class="brand-logo" onerror="this.style.display='none'">
+        <span class="brand-name">Shaynly</span>
+        <span class="brand-tag">Business &amp; Tools</span>
       </a>
-      <nav class="nav-links">
+
+      <div class="mobile-controls">
+        <a href="/tools/" class="mobile-tools-pill">Tools (108)</a>
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primary-nav">
+          <svg class="icon-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+          <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <nav class="nav-links" id="primary-nav" aria-label="Primary Navigation">
         <a href="/">Home</a>
         <a href="/category/marketing/">Marketing</a>
         <a href="/category/management/">Management</a>
         <a href="/category/technology/">Technology</a>
         <a href="/category/resources/">Resources</a>
-        <a href="/tools/" class="nav-btn">Tools (100+)</a>
+        <a href="#site-explorer">All 357 Links</a>
+        <a href="/tools/" class="nav-btn">Tools (108+)</a>
       </nav>
     </div>
   </header>
 
-  <main class="container">
-    <div class="hero-banner">
-      <h1>Strategic Frameworks &amp; Free Browser Utilities</h1>
-      <p>
-        Evidence-based marketing strategies, executive business operations, and 100+ high-performance client tools.
-      </p>
-      <div style="display: flex; gap: 12px; justify-content: center; flex-wrap: wrap;">
-        <a href="/category/marketing/" style="background: var(--primary); color: #ffffff; padding: 12px 24px; border-radius: 8px; font-weight: 700; text-decoration: none;">Explore Marketing</a>
-        <a href="/tools/" style="background: rgba(255,255,255,0.1); color: #ffffff; border: 1px solid rgba(255,255,255,0.2); padding: 12px 24px; border-radius: 8px; font-weight: 700; text-decoration: none;">100+ Free Tools &rarr;</a>
+  <main class="container main-wrap">
+    <!-- Hero + Instant Two-Click Site Command Search -->
+    <section class="hero-panel" aria-labelledby="hero-h1">
+      <div class="hero-badges">
+        <span class="hero-badge">Two-Click Content Architecture</span>
+        <span class="live-pill"><span class="live-dot" aria-hidden="true"></span>243 Guides &bull; 108 Browser Tools</span>
       </div>
+      <h1 class="hero-title" id="hero-h1">Strategic Playbooks &amp; 108+ Browser Utilities</h1>
+      <p class="hero-sub">
+        Navigate Shaynly's complete library of digital marketing systems, executive management frameworks, AI engineering guides, and zero-backend web tools—every page on the site is reachable within two clicks.
+      </p>
+
+      <div class="command-bar">
+        <form class="command-input-row" id="heroSearchForm">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input type="search" id="heroSearchInput" class="command-input" placeholder="Search all 243 guides &amp; 108 tools (e.g. SEO, GST, AdSense, CSS, Bengaluru)..." aria-label="Search entire Shaynly website">
+          <button type="submit" class="command-jump-btn">Find in 2 Clicks</button>
+        </form>
+        <div class="quick-pills" aria-label="Quick section jump">
+          <button type="button" class="quick-pill" data-jump-tab="marketing">Marketing <span class="quick-pill-count">59</span></button>
+          <button type="button" class="quick-pill" data-jump-tab="management">Management <span class="quick-pill-count">65</span></button>
+          <button type="button" class="quick-pill" data-jump-tab="technology">Technology <span class="quick-pill-count">52</span></button>
+          <button type="button" class="quick-pill" data-jump-tab="resources">Resources <span class="quick-pill-count">67</span></button>
+          <button type="button" class="quick-pill" data-jump-tab="tools">Browser Tools <span class="quick-pill-count">108</span></button>
+          <button type="button" class="quick-pill" data-jump-tab="core">Core Pages <span class="quick-pill-count">6</span></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Click 1: Strategic Knowledge & Tool Hubs -->
+    <div class="sec-head">
+      <div>
+        <h2 class="sec-title">5 Core Knowledge &amp; Utility Hubs</h2>
+        <p class="sec-sub">Click &ldquo;Open Index&rdquo; to inspect every URL right here, or jump directly to the hub archive.</p>
+      </div>
+      <a href="#site-explorer" class="sec-link">Open Full Site Index &darr;</a>
     </div>
 
-    <h2 style="font-size: 24px; font-weight: 800; color: var(--slate-900); margin-bottom: 20px;">Strategic Knowledge Hubs</h2>
-    <div class="cat-grid">
-      <a href="/category/marketing/" class="cat-card">
+    <section class="hub-grid" aria-label="Website Category Hubs">
+      <article class="hub-card">
         <div>
-          <h3>Digital Marketing &amp; SEO</h3>
-          <p>Actionable search engine positioning, keyword intelligence, and acquisition systems.</p>
+          <div class="hub-top">
+            <span class="hub-kicker">Growth &amp; SEO</span>
+            <span class="hub-count">59 Guides</span>
+          </div>
+          <h3 class="hub-title" style="margin-top:10px;">Digital Marketing</h3>
+          <p class="hub-desc" style="margin-top:6px;">Search engine positioning, AEO visibility, Google Maps local SEO, and acquisition funnels.</p>
         </div>
-        <span class="count">59 Articles &rarr;</span>
-      </a>
-      <a href="/category/management/" class="cat-card">
-        <div>
-          <h3>Business Management</h3>
-          <p>Executive strategy, scaling methodologies, high-leverage workflows, and operations.</p>
+        <div class="hub-actions">
+          <button type="button" class="hub-open-btn" data-jump-tab="marketing">Open 59 Links</button>
+          <a href="/category/marketing/" class="hub-ext-link">Hub &rarr;</a>
         </div>
-        <span class="count">65 Articles &rarr;</span>
-      </a>
-      <a href="/category/technology/" class="cat-card">
-        <div>
-          <h3>Technology &amp; AI</h3>
-          <p>Generative AI workflows, deep-tech systems, machine learning architectures, and modern engineering.</p>
-        </div>
-        <span class="count">52 Articles &rarr;</span>
-      </a>
-      <a href="/category/resources/" class="cat-card">
-        <div>
-          <h3>Design &amp; Developer Resources</h3>
-          <p>Component libraries, CSS patterns, design systems, and frontend developer utilities.</p>
-        </div>
-        <span class="count">67 Articles &rarr;</span>
-      </a>
-    </div>
+      </article>
 
-    <div style="margin: 30px 0; text-align: center;">
+      <article class="hub-card">
+        <div>
+          <div class="hub-top">
+            <span class="hub-kicker">Operations</span>
+            <span class="hub-count">65 Guides</span>
+          </div>
+          <h3 class="hub-title" style="margin-top:10px;">Business Management</h3>
+          <p class="hub-desc" style="margin-top:6px;">Founder fundraising, Lean Six Sigma agency profitability, and operating playbooks.</p>
+        </div>
+        <div class="hub-actions">
+          <button type="button" class="hub-open-btn" data-jump-tab="management">Open 65 Links</button>
+          <a href="/category/management/" class="hub-ext-link">Hub &rarr;</a>
+        </div>
+      </article>
+
+      <article class="hub-card">
+        <div>
+          <div class="hub-top">
+            <span class="hub-kicker">AI &amp; Web</span>
+            <span class="hub-count">52 Guides</span>
+          </div>
+          <h3 class="hub-title" style="margin-top:10px;">Technology &amp; AI</h3>
+          <p class="hub-desc" style="margin-top:6px;">Agentic search briefings, UCP commerce protocols, indexing speed, and AI systems.</p>
+        </div>
+        <div class="hub-actions">
+          <button type="button" class="hub-open-btn" data-jump-tab="technology">Open 52 Links</button>
+          <a href="/category/technology/" class="hub-ext-link">Hub &rarr;</a>
+        </div>
+      </article>
+
+      <article class="hub-card">
+        <div>
+          <div class="hub-top">
+            <span class="hub-kicker">Code &amp; UI</span>
+            <span class="hub-count">67 Guides</span>
+          </div>
+          <h3 class="hub-title" style="margin-top:10px;">Developer Resources</h3>
+          <p class="hub-desc" style="margin-top:6px;">CSS pattern and keyframe studios, templates, UI packs, and frontend starter kits.</p>
+        </div>
+        <div class="hub-actions">
+          <button type="button" class="hub-open-btn" data-jump-tab="resources">Open 67 Links</button>
+          <a href="/category/resources/" class="hub-ext-link">Hub &rarr;</a>
+        </div>
+      </article>
+
+      <article class="hub-card">
+        <div>
+          <div class="hub-top">
+            <span class="hub-kicker">Client-Side</span>
+            <span class="hub-count">108 Tools</span>
+          </div>
+          <h3 class="hub-title" style="margin-top:10px;">Browser Tools</h3>
+          <p class="hub-desc" style="margin-top:6px;">GST, Invoice, QR Studio, AdSense, Business Card, and Finance calculators with zero backend.</p>
+        </div>
+        <div class="hub-actions">
+          <button type="button" class="hub-open-btn" data-jump-tab="tools">Open 108 Tools</button>
+          <a href="/tools/" class="hub-ext-link">Suite &rarr;</a>
+        </div>
+      </article>
+    </section>
+
+    <!-- AdSense Placement 1 -->
+    <div class="ad-slot-wrap" aria-label="Advertisement">
+      <span class="ad-label">Advertisement</span>
       <ins class="adsbygoogle"
            style="display:block"
            data-ad-client="ca-pub-2218316924082551"
@@ -201,220 +686,477 @@
       <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
     </div>
 
-    <div style="display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 20px;">
-      <h2 style="font-size: 24px; font-weight: 800; color: var(--slate-900); margin: 0;">Latest Executive Guides</h2>
-      <a href="/site-map/" style="color: var(--primary); font-weight: 700; text-decoration: none; font-size: 14px;">View All 243 &rarr;</a>
-    </div>
-
-    <div class="cards-grid">
-      <a class="card" href="/startup-booted-fundraising-strategy/">
-        <img src="/wp-content/uploads/2026/03/Startup-Booted-Fundraising-Strategy-How-Founders-Raise-Without-Losing-Control.png.webp"
-             alt="Startup Booted Fundraising Strategy: How Founders Raise Without Losing Control in 2026"
-             width="600"
-             height="338"
-             loading="eager" fetchpriority="high"
-             style="width:100%;height:180px;object-fit:cover;border-radius:8px;margin-bottom:12px;"
-             onerror="this.src='/assets/images/shaynly-og.png'">
-        <span class="card-cat">Management</span>
-        <h3 class="card-title">Startup Booted Fundraising Strategy: How Founders Raise Without Losing Control in 2026</h3>
-        <p class="card-desc">founder guide to startup booted fundraising strategy, non-dilutive capital, SAFE vs priced rounds, dilution planning, and control-preserving fundraising decisions.</p>
-        <div class="card-footer">
-          <span>2026-05-13</span>
-          <span style="color:var(--primary);font-weight:700;">Read Guide &rarr;</span>
+    <!-- Two-Click Full Site Explorer -->
+    <section id="site-explorer" class="explorer-card" aria-labelledby="explorer-h2">
+      <div class="explorer-top">
+        <div>
+          <h2 class="sec-title" id="explorer-h2" style="margin:0;">Complete Site Explorer (357 Pages &amp; Tools)</h2>
+          <p class="sec-sub" style="margin-top:4px;">Click any section tab (Click 1), then open any guide or tool directly (Click 2).</p>
         </div>
-      </a>
-      <a class="card" href="/search-engine-positioning-seo/">
-        <img src="/wp-content/uploads/2026/02/Search-Engine-Positioning-SEO-2026-Guide-to-Rank-1-Dominate-SERPs.png.webp"
-             alt="Search Engine Positioning SEO: 2026 Guide to Rank #1 &amp; Dominate SERPs"
-             width="600"
-             height="338"
-             loading="eager" fetchpriority="high"
-             style="width:100%;height:180px;object-fit:cover;border-radius:8px;margin-bottom:12px;"
-             onerror="this.src='/assets/images/shaynly-og.png'">
-        <span class="card-cat">Marketing</span>
-        <h3 class="card-title">Search Engine Positioning SEO: 2026 Guide to Rank #1 &amp; Dominate SERPs</h3>
-        <p class="card-desc">Top Google positions capture 28% of clicks. This 2026 guide delivers battle-tested search engine positioning SEO tactics from Shaynly Bangalore to boost your rankings from page 2 to #1. Free audit + tools included.</p>
-        <div class="card-footer">
-          <span>2026-02-22</span>
-          <span style="color:var(--primary);font-weight:700;">Read Guide &rarr;</span>
-        </div>
-      </a>
-      <a class="card" href="/google-ads-for-doctors-seo-outline/">
-        <img src="/wp-content/uploads/2026/02/Google-Ads-for-Doctors-SEO-Outline-Building-a-High-Precision-Patient-Acquisition-Engine.png.webp"
-             alt="Google Ads for Doctors SEO Outline: Building a High-Precision Patient Acquisition Engine"
-             width="600"
-             height="338"
-             loading="eager" fetchpriority="high"
-             style="width:100%;height:180px;object-fit:cover;border-radius:8px;margin-bottom:12px;"
-             onerror="this.src='/assets/images/shaynly-og.png'">
-        <span class="card-cat">Marketing</span>
-        <h3 class="card-title">Google Ads for Doctors SEO Outline: Building a High-Precision Patient Acquisition Engine</h3>
-        <p class="card-desc">The definitive Google Ads for Doctors SEO outline for 2026. HIPAA-compliant tracking, medical E-E-A-T, Local Service Ads, schema markup, Core Web Vitals, and a free Patient Acquisition ROI Calculator. By Sivanandan N at Shaynly.</p>
-        <div class="card-footer">
-          <span>2026-02-21</span>
-          <span style="color:var(--primary);font-weight:700;">Read Guide &rarr;</span>
-        </div>
-      </a>
-      <a class="card" href="/101-creative-fundraising-ideas-for-2026/">
-        <img src="/wp-content/uploads/2026/02/101-Creative-Fundraising-Ideas-for-2026-The-Ultimate-High-Margin-Guide-for-Nonprofits-Schools-.png.webp"
-             alt="101+ Creative Fundraising Ideas for 2026: The Ultimate High-Margin Guide for Nonprofits &amp; Schools"
-             width="600"
-             height="338"
-             loading="lazy" decoding="async"
-             style="width:100%;height:180px;object-fit:cover;border-radius:8px;margin-bottom:12px;"
-             onerror="this.src='/assets/images/shaynly-og.png'">
-        <span class="card-cat">Management</span>
-        <h3 class="card-title">101+ Creative Fundraising Ideas for 2026: The Ultimate High-Margin Guide for Nonprofits &amp; Schools</h3>
-        <p class="card-desc">Discover 101+ high-margin creative fundraising ideas for 2026. Lean Six Sigma-optimized strategies for nonprofits, schools, and community groups. Includes an interactive ROI calculator, Idea Finder tool, and corporate partnership blueprints. By Sivanandan N at Shaynly.</p>
-        <div class="card-footer">
-          <span>2026-02-20</span>
-          <span style="color:var(--primary);font-weight:700;">Read Guide &rarr;</span>
-        </div>
-      </a>
-      <a class="card" href="/creative-agency-business-model-revenue-structure/">
-        <img src="/wp-content/uploads/2026/02/Creative-Agency-Business-Model-Revenue-Structure-Engineering-Profit-with-Lean-Six-Sigma-1.png.webp"
-             alt="Creative Agency Business Model Revenue Structure: Engineering Profit with Lean Six Sigma"
-             width="600"
-             height="338"
-             loading="lazy" decoding="async"
-             style="width:100%;height:180px;object-fit:cover;border-radius:8px;margin-bottom:12px;"
-             onerror="this.src='/assets/images/shaynly-og.png'">
-        <span class="card-cat">Management</span>
-        <h3 class="card-title">Creative Agency Business Model Revenue Structure: Engineering Profit with Lean Six Sigma</h3>
-        <p class="card-desc">The definitive guide to engineering profit in your creative agency using Lean Six Sigma. Eliminate the 8 DOWNTIME wastes, build recurring revenue structures, and transform your agency from a service provider into a high-margin profit engine. By Sivanandan N at Shaynly.</p>
-        <div class="card-footer">
-          <span>2026-02-19</span>
-          <span style="color:var(--primary);font-weight:700;">Read Guide &rarr;</span>
-        </div>
-      </a>
-      <a class="card" href="/how-to-add-your-website-to-google-search/">
-        <img src="/wp-content/uploads/2026/01/How-to-Add-Your-Website-to-Google-Search.png.webp"
-             alt="How to Add Your Website to Google Search: Complete 24-48 Hour Indexing Guide"
-             width="600"
-             height="338"
-             loading="lazy" decoding="async"
-             style="width:100%;height:180px;object-fit:cover;border-radius:8px;margin-bottom:12px;"
-             onerror="this.src='/assets/images/shaynly-og.png'">
-        <span class="card-cat">Technology</span>
-        <h3 class="card-title">How to Add Your Website to Google Search: Complete 24-48 Hour Indexing Guide</h3>
-        <p class="card-desc">New site not appearing in Google? Complete step-by-step guide to add your website to Google Search in 24-48 hours using Google Search Console, sitemaps, and WordPress optimization. Includes troubleshooting, local SEO tips for Bengaluru, and rapid indexing tactics.</p>
-        <div class="card-footer">
-          <span>2026-01-29</span>
-          <span style="color:var(--primary);font-weight:700;">Read Guide &rarr;</span>
-        </div>
-      </a>
-      <a class="card" href="/the-90-day-digital-transformation/">
-        <img src="/wp-content/uploads/2026/01/The-90-Day-Digital-Transformation-2.0.png.webp"
-             alt="The 90-Day Digital Transformation 2.0: Navigating the 2026 Digital Cliff"
-             width="600"
-             height="338"
-             loading="lazy" decoding="async"
-             style="width:100%;height:180px;object-fit:cover;border-radius:8px;margin-bottom:12px;"
-             onerror="this.src='/assets/images/shaynly-og.png'">
-        <span class="card-cat">Technology</span>
-        <h3 class="card-title">The 90-Day Digital Transformation 2.0: Navigating the 2026 Digital Cliff</h3>
-        <p class="card-desc">Executive summary on surviving the 2026 Digital Cliff where conversational AI replaces traditional search. Learn the Shaynly Growth Architecture: AI-First brand authority, omnichannel dominance, and lean growth engine powered by DMAIC methodology. Transform from offline legacy in 90-day digital transformation.</p>
-        <div class="card-footer">
-          <span>2026-01-28</span>
-          <span style="color:var(--primary);font-weight:700;">Read Guide &rarr;</span>
-        </div>
-      </a>
-      <a class="card" href="/google-ai-agentic-search/">
-        <img src="/wp-content/uploads/2026/01/Google-AI-Agentic-Search-Has-Hijacked-Local-Search.png.webp"
-             alt="Google AI Agentic Search Has &quot;Hijacked&quot; Local Search 2026"
-             width="600"
-             height="338"
-             loading="lazy" decoding="async"
-             style="width:100%;height:180px;object-fit:cover;border-radius:8px;margin-bottom:12px;"
-             onerror="this.src='/assets/images/shaynly-og.png'">
-        <span class="card-cat">Technology</span>
-        <h3 class="card-title">Google AI Agentic Search Has &quot;Hijacked&quot; Local Search 2026</h3>
-        <p class="card-desc">Critical briefing on how Google AI has stopped trusting manual inputs and now controls local search through agentic systems. Learn why the Map Pack is 50% dead, how AI agents scrape and override business data, and the blueprint for surviving the zero-click era. By Sivanandan N at Shaynly</p>
-        <div class="card-footer">
-          <span>2026-01-27</span>
-          <span style="color:var(--primary);font-weight:700;">Read Guide &rarr;</span>
-        </div>
-      </a>
-      <a class="card" href="/ucp-revolution-googles-universal-commerce-protocol/">
-        <img src="/wp-content/uploads/2026/01/The-UCP-Revolution-How-Googles-Universal-Commerce-Protocol-is-Changing-E-Commerce-Forever.png.webp"
-             alt="The UCP Revolution: How Google&#x27;s Universal Commerce Protocol is Changing E-Commerce Forever"
-             width="600"
-             height="338"
-             loading="lazy" decoding="async"
-             style="width:100%;height:180px;object-fit:cover;border-radius:8px;margin-bottom:12px;"
-             onerror="this.src='/assets/images/shaynly-og.png'">
-        <span class="card-cat">Technology</span>
-        <h3 class="card-title">The UCP Revolution: How Google&#x27;s Universal Commerce Protocol is Changing E-Commerce Forever</h3>
-        <p class="card-desc">The UCP Revolution The UCP Revolution: How Google&#x27;s Universal Commerce Protocol is Changing E-Commerce Forever | Shaynly.com Table of Contents I. The End of...</p>
-        <div class="card-footer">
-          <span>2026-01-26</span>
-          <span style="color:var(--primary);font-weight:700;">Read Guide &rarr;</span>
-        </div>
-      </a>
-    </div>
-
-    <div style="background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%); border-radius: 12px; padding: 36px 30px; margin: 50px 0 30px; color: #ffffff; text-align: center;">
-      <h2 style="font-size: 26px; font-weight: 800; margin-bottom: 12px; color: #ffffff;">Need Free Business &amp; Marketing Tools?</h2>
-      <p style="font-size: 15px; color: #94a3b8; max-width: 600px; margin: 0 auto 24px; line-height: 1.6;">
-        Explore over 100 client-side web tools that run 100% in your browser. From invoice creation and GST calculation to QR code studios and UTM builders.
-      </p>
-      <div style="display: flex; gap: 12px; justify-content: center; flex-wrap: wrap;">
-        <a href="/tools/invoice.html" style="background: rgba(255,255,255,0.1); color: #ffffff; padding: 10px 20px; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 14px; border: 1px solid rgba(255,255,255,0.2);">Invoice Generator</a>
-        <a href="/tools/gst.html" style="background: rgba(255,255,255,0.1); color: #ffffff; padding: 10px 20px; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 14px; border: 1px solid rgba(255,255,255,0.2);">GST Calculator</a>
-        <a href="/tools/qr-studio.html" style="background: rgba(255,255,255,0.1); color: #ffffff; padding: 10px 20px; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 14px; border: 1px solid rgba(255,255,255,0.2);">QR Studio</a>
-        <a href="/tools/" style="background: var(--primary); color: #ffffff; padding: 10px 24px; border-radius: 8px; text-decoration: none; font-weight: 700; font-size: 14px;">Explore 100+ Tools &rarr;</a>
+        <a href="/site-map/" class="sec-link">Static HTML Sitemap &rarr;</a>
       </div>
+
+      <div class="explorer-tabs" id="explorerTabs" role="tablist" aria-label="Complete website directory sections">
+        <button type="button" class="tab-btn is-active" role="tab" aria-selected="true" data-tab="all">All Site <span class="tab-count">357</span></button>
+        <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="marketing">Marketing <span class="tab-count">59</span></button>
+        <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="management">Management <span class="tab-count">65</span></button>
+        <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="technology">Technology <span class="tab-count">52</span></button>
+        <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="resources">Resources <span class="tab-count">67</span></button>
+        <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="tools">Tools <span class="tab-count">108</span></button>
+        <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="core">Core Pages <span class="tab-count">6</span></button>
+      </div>
+
+      <div class="subfilter-row" id="toolSubfilters" style="display:none;" aria-label="Filter browser tools by discipline">
+        <button type="button" class="subfilter-btn is-active" data-toolcat="all">All Tools (108)</button>
+        <button type="button" class="subfilter-btn" data-toolcat="Business &amp; Finance">Business &amp; Finance (40)</button>
+        <button type="button" class="subfilter-btn" data-toolcat="Marketing &amp; SEO">Marketing &amp; SEO (25)</button>
+        <button type="button" class="subfilter-btn" data-toolcat="Productivity &amp; Management">Productivity &amp; Management (23)</button>
+        <button type="button" class="subfilter-btn" data-toolcat="Design &amp; Development">Design &amp; Development (20)</button>
+      </div>
+
+      <div class="explorer-toolbar">
+        <input type="search" id="explorerFilter" class="explorer-filter-input" placeholder="Filter titles or URLs in current view..." aria-label="Filter directory items">
+        <span class="explorer-meta" id="explorerCountMeta">Showing 0 of 357</span>
+      </div>
+
+      <div class="directory-grid" id="directoryGrid" aria-live="polite"></div>
+
+      <noscript>
+        <p style="font-size:14px;color:var(--ink-2);">
+          Browse all sections directly: <a href="/category/marketing/">Marketing (59)</a> &bull;
+          <a href="/category/management/">Management (65)</a> &bull;
+          <a href="/category/technology/">Technology (52)</a> &bull;
+          <a href="/category/resources/">Resources (67)</a> &bull;
+          <a href="/tools/">All 108 Browser Tools</a> &bull;
+          <a href="/site-map/">Full HTML Site Map</a>
+        </p>
+      </noscript>
+    </section>
+
+    <!-- Latest Executive Guides (Click 1) -->
+    <div class="sec-head">
+      <div>
+        <h2 class="sec-title">Latest Executive Playbooks</h2>
+        <p class="sec-sub">Direct 1-click access to our newest 2026 strategy and search guides.</p>
+      </div>
+      <a href="/site-map/" class="sec-link">View All 243 Guides &rarr;</a>
     </div>
+
+    <section class="cards-grid" aria-label="Featured Articles">
+      <a class="guide-card" href="/startup-booted-fundraising-strategy/">
+        <img class="guide-img" src="/wp-content/uploads/2026/03/Startup-Booted-Fundraising-Strategy-How-Founders-Raise-Without-Losing-Control.png.webp" alt="Startup Booted Fundraising Strategy" width="600" height="338" loading="eager" fetchpriority="high" onerror="this.src='/assets/images/shaynly-og.png'">
+        <span class="guide-cat">Management</span>
+        <h3 class="guide-title">Startup Booted Fundraising Strategy: How Founders Raise Without Losing Control in 2026</h3>
+        <p class="guide-desc">Non-dilutive capital, SAFE vs priced rounds, dilution planning, and control-preserving fundraising decisions.</p>
+        <div class="guide-foot"><span>2026-05-13</span><span>Read Guide &rarr;</span></div>
+      </a>
+
+      <a class="guide-card" href="/search-engine-positioning-seo/">
+        <img class="guide-img" src="/wp-content/uploads/2026/02/Search-Engine-Positioning-SEO-2026-Guide-to-Rank-1-Dominate-SERPs.png.webp" alt="Search Engine Positioning SEO" width="600" height="338" loading="eager" onerror="this.src='/assets/images/shaynly-og.png'">
+        <span class="guide-cat">Marketing</span>
+        <h3 class="guide-title">Search Engine Positioning SEO: 2026 Guide to Rank #1 &amp; Dominate SERPs</h3>
+        <p class="guide-desc">Battle-tested search engine positioning tactics to lift high-intent pages from page 2 into top clicks.</p>
+        <div class="guide-foot"><span>2026-02-22</span><span>Read Guide &rarr;</span></div>
+      </a>
+
+      <a class="guide-card" href="/google-ads-for-doctors-seo-outline/">
+        <img class="guide-img" src="/wp-content/uploads/2026/02/Google-Ads-for-Doctors-SEO-Outline-Building-a-High-Precision-Patient-Acquisition-Engine.png.webp" alt="Google Ads for Doctors SEO Outline" width="600" height="338" loading="eager" onerror="this.src='/assets/images/shaynly-og.png'">
+        <span class="guide-cat">Marketing</span>
+        <h3 class="guide-title">Google Ads for Doctors SEO Outline: Patient Acquisition Engine</h3>
+        <p class="guide-desc">Medical E-E-A-T, Local Service Ads, compliant conversion tracking, and patient ROI benchmarks.</p>
+        <div class="guide-foot"><span>2026-02-21</span><span>Read Guide &rarr;</span></div>
+      </a>
+
+      <a class="guide-card" href="/101-creative-fundraising-ideas-for-2026/">
+        <img class="guide-img" src="/wp-content/uploads/2026/02/101-Creative-Fundraising-Ideas-for-2026-The-Ultimate-High-Margin-Guide-for-Nonprofits-Schools-.png.webp" alt="101+ Creative Fundraising Ideas for 2026" width="600" height="338" loading="lazy" decoding="async" onerror="this.src='/assets/images/shaynly-og.png'">
+        <span class="guide-cat">Management</span>
+        <h3 class="guide-title">101+ Creative Fundraising Ideas for 2026: High-Margin Guide</h3>
+        <p class="guide-desc">Lean Six Sigma-optimized fundraising blueprints for nonprofits, schools, and community sponsors.</p>
+        <div class="guide-foot"><span>2026-02-20</span><span>Read Guide &rarr;</span></div>
+      </a>
+
+      <a class="guide-card" href="/creative-agency-business-model-revenue-structure/">
+        <img class="guide-img" src="/wp-content/uploads/2026/02/Creative-Agency-Business-Model-Revenue-Structure-Engineering-Profit-with-Lean-Six-Sigma-1.png.webp" alt="Creative Agency Business Model Revenue Structure" width="600" height="338" loading="lazy" decoding="async" onerror="this.src='/assets/images/shaynly-og.png'">
+        <span class="guide-cat">Management</span>
+        <h3 class="guide-title">Creative Agency Business Model: Engineering Profit with Lean Six Sigma</h3>
+        <p class="guide-desc">Eliminate DOWNTIME wastes, structure retainers cleanly, and turn creative delivery into margin.</p>
+        <div class="guide-foot"><span>2026-02-19</span><span>Read Guide &rarr;</span></div>
+      </a>
+
+      <a class="guide-card" href="/how-to-add-your-website-to-google-search/">
+        <img class="guide-img" src="/wp-content/uploads/2026/01/How-to-Add-Your-Website-to-Google-Search.png.webp" alt="How to Add Your Website to Google Search" width="600" height="338" loading="lazy" decoding="async" onerror="this.src='/assets/images/shaynly-og.png'">
+        <span class="guide-cat">Technology</span>
+        <h3 class="guide-title">How to Add Your Website to Google Search: 24-48 Hour Indexing Guide</h3>
+        <p class="guide-desc">Step-by-step Google Search Console, XML sitemap, and technical crawl troubleshooting.</p>
+        <div class="guide-foot"><span>2026-01-29</span><span>Read Guide &rarr;</span></div>
+      </a>
+
+      <a class="guide-card" href="/the-90-day-digital-transformation/">
+        <img class="guide-img" src="/wp-content/uploads/2026/01/The-90-Day-Digital-Transformation-2.0.png.webp" alt="The 90-Day Digital Transformation 2.0" width="600" height="338" loading="lazy" decoding="async" onerror="this.src='/assets/images/shaynly-og.png'">
+        <span class="guide-cat">Technology</span>
+        <h3 class="guide-title">The 90-Day Digital Transformation 2.0: Navigating the 2026 Cliff</h3>
+        <p class="guide-desc">Executive roadmap for AI-first authority and DMAIC growth operations in a zero-click landscape.</p>
+        <div class="guide-foot"><span>2026-01-28</span><span>Read Guide &rarr;</span></div>
+      </a>
+
+      <a class="guide-card" href="/google-ai-agentic-search/">
+        <img class="guide-img" src="/wp-content/uploads/2026/01/Google-AI-Agentic-Search-Has-Hijacked-Local-Search.png.webp" alt="Google AI Agentic Search" width="600" height="338" loading="lazy" decoding="async" onerror="this.src='/assets/images/shaynly-og.png'">
+        <span class="guide-cat">Technology</span>
+        <h3 class="guide-title">Google AI Agentic Search Has &ldquo;Hijacked&rdquo; Local Search 2026</h3>
+        <p class="guide-desc">How autonomous search agents verify local entity signals and what replaces static directory tricks.</p>
+        <div class="guide-foot"><span>2026-01-27</span><span>Read Guide &rarr;</span></div>
+      </a>
+
+      <a class="guide-card" href="/ucp-revolution-googles-universal-commerce-protocol/">
+        <img class="guide-img" src="/wp-content/uploads/2026/01/The-UCP-Revolution-How-Googles-Universal-Commerce-Protocol-is-Changing-E-Commerce-Forever.png.webp" alt="The UCP Revolution" width="600" height="338" loading="lazy" decoding="async" onerror="this.src='/assets/images/shaynly-og.png'">
+        <span class="guide-cat">Technology</span>
+        <h3 class="guide-title">The UCP Revolution: Google's Universal Commerce Protocol</h3>
+        <p class="guide-desc">How standardized commerce protocols reshape catalog discovery, agent checkout, and merchant feeds.</p>
+        <div class="guide-foot"><span>2026-01-26</span><span>Read Guide &rarr;</span></div>
+      </a>
+    </section>
+
+    <!-- Flagship Browser Tools (Click 1) -->
+    <div class="sec-head">
+      <div>
+        <h2 class="sec-title">Flagship Client-Side Tools</h2>
+        <p class="sec-sub">Fast, privacy-first browser utilities—open any tool directly or explore all 108.</p>
+      </div>
+      <a href="/tools/" class="sec-link">All 108 Browser Tools &rarr;</a>
+    </div>
+
+    <section class="tools-spot-grid" aria-label="Popular Browser Utilities">
+      <a href="/tools/invoice.html" class="tool-spot">
+        <span class="tool-spot-icon" aria-hidden="true">INV</span>
+        <span><span class="tool-spot-name">Invoice Generator</span><span class="tool-spot-sub">Print-ready client billing</span></span>
+      </a>
+      <a href="/tools/gst.html" class="tool-spot">
+        <span class="tool-spot-icon" aria-hidden="true">GST</span>
+        <span><span class="tool-spot-name">GST Calculator</span><span class="tool-spot-sub">Inclusive &amp; exclusive tax slabs</span></span>
+      </a>
+      <a href="/tools/qr-studio.html" class="tool-spot">
+        <span class="tool-spot-icon" aria-hidden="true">QR</span>
+        <span><span class="tool-spot-name">QR Code Studio</span><span class="tool-spot-sub">High-res branded QR vectors</span></span>
+      </a>
+      <a href="/tools/brandkit.html" class="tool-spot">
+        <span class="tool-spot-icon" aria-hidden="true">KIT</span>
+        <span><span class="tool-spot-name">Brand Kit Designer</span><span class="tool-spot-sub">Palette &amp; typography specs</span></span>
+      </a>
+      <a href="/tools/utm.html" class="tool-spot">
+        <span class="tool-spot-icon" aria-hidden="true">UTM</span>
+        <span><span class="tool-spot-name">UTM Campaign Builder</span><span class="tool-spot-sub">Clean GA4 attribution links</span></span>
+      </a>
+      <a href="/business-card-generator/" class="tool-spot">
+        <span class="tool-spot-icon" aria-hidden="true">CRD</span>
+        <span><span class="tool-spot-name">Business Card Studio</span><span class="tool-spot-sub">300 DPI two-sided cards</span></span>
+      </a>
+      <a href="/adsense-revenue-calculator/" class="tool-spot">
+        <span class="tool-spot-icon" aria-hidden="true">RPM</span>
+        <span><span class="tool-spot-name">AdSense Calculator</span><span class="tool-spot-sub">CTR, CPC, GEO &amp; RPM model</span></span>
+      </a>
+      <a href="/tools/breakeven-calculator.html" class="tool-spot">
+        <span class="tool-spot-icon" aria-hidden="true">BEP</span>
+        <span><span class="tool-spot-name">Breakeven Calculator</span><span class="tool-spot-sub">Unit margin &amp; safety runway</span></span>
+      </a>
+      <a href="/css-pattern-generator/" class="tool-spot">
+        <span class="tool-spot-icon" aria-hidden="true">PAT</span>
+        <span><span class="tool-spot-name">CSS Pattern Generator</span><span class="tool-spot-sub">Pure-CSS repeating patterns</span></span>
+      </a>
+      <a href="/text-animation-effects-dark/" class="tool-spot">
+        <span class="tool-spot-icon" aria-hidden="true">TXT</span>
+        <span><span class="tool-spot-name">Text Animation Studio</span><span class="tool-spot-sub">24 kinetic CSS presets</span></span>
+      </a>
+      <a href="/random-css-animation-generator/" class="tool-spot">
+        <span class="tool-spot-icon" aria-hidden="true">KFR</span>
+        <span><span class="tool-spot-name">CSS Keyframe Studio</span><span class="tool-spot-sub">60fps compositor generator</span></span>
+      </a>
+      <a href="/markdown-to-html-converter/" class="tool-spot">
+        <span class="tool-spot-icon" aria-hidden="true">MD</span>
+        <span><span class="tool-spot-name">Markdown to HTML</span><span class="tool-spot-sub">Clean semantic export</span></span>
+      </a>
+    </section>
+
+    <!-- AdSense Placement 2 -->
+    <div class="ad-slot-wrap" aria-label="Advertisement">
+      <span class="ad-label">Advertisement</span>
+      <ins class="adsbygoogle"
+           style="display:block"
+           data-ad-client="ca-pub-2218316924082551"
+           data-ad-slot="auto"
+           data-ad-format="auto"
+           data-full-width-responsive="true"></ins>
+      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+    </div>
+
+    <!-- Trust, Editorial Standards & FAQ -->
+    <section class="trust-grid" aria-label="Editorial Authority and FAQs">
+      <div class="trust-card">
+        <h2>About the Shaynly Knowledge Platform</h2>
+        <p>
+          Founded in Bengaluru and managed by <strong>Sivanandan N</strong>, Shaynly publishes operator-focused frameworks across Search &amp; AI visibility (SEO/AEO), Lean Six Sigma business operations, and modern edge-deployed web engineering.
+        </p>
+        <p>
+          Every guide avoids filler theory in favor of verifiable checklists, calculators, and self-contained utilities hosted on a fast static architecture.
+        </p>
+        <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;">
+          <a href="/about-us/" class="hub-ext-link">About Shaynly &rarr;</a>
+          <a href="/contact-us/" class="hub-ext-link">Contact Us &rarr;</a>
+          <a href="/10-business-marketing-strategies-bengaluru-startups/" class="hub-ext-link">Bengaluru Playbook &rarr;</a>
+        </div>
+      </div>
+
+      <div class="trust-card">
+        <h2>Quick Answers</h2>
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>
+              <span>How can I reach any article or tool on Shaynly within two clicks?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-answer">
+              Use the Complete Site Explorer above: select any category tab or type in the Command Search bar (Click 1), then click directly on any of the 243 guides or 108 tools to open it (Click 2).
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary>
+              <span>Do Shaynly browser tools upload my data to external servers?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-answer">
+              No. All 108 browser utilities run locally inside your browser session with HTML5 Canvas, CSS, and JavaScript.
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary>
+              <span>How often are guides and utilities updated?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-answer">
+              Core strategy playbooks, schema standards, and interactive tools are continuously refreshed for 2026 search, AI indexing, and Core Web Vitals performance.
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
   </main>
 
-  <!-- Global Shaynly Footer -->
   <footer class="footer">
-    <div class="footer-wrap">
-      <div>
-        <h4>About Shaynly</h4>
-        <p style="font-size: 14px; line-height: 1.7; margin-bottom: 14px; color: #94a3b8;">
-          Shaynly is a strategic business marketing and management platform providing evidence-based growth frameworks, offline-first client-side web tools, and digital utilities.
-        </p>
-        <p style="font-size: 13px; color: #64748b;">
-          Published &amp; Managed by Sivanandan N.
-        </p>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>About Shaynly</h4>
+          <p style="margin-bottom: 12px;">
+            Shaynly is a Bengaluru-based business marketing, brand communications, and digital growth platform offering practical playbooks and client-side web utilities.
+          </p>
+          <p style="font-size: 13px; color: #64748b;">Published &amp; Managed by Sivanandan N.</p>
+        </div>
+        <div>
+          <h4>Article Categories</h4>
+          <ul>
+            <li><a href="/category/marketing/">Digital Marketing &amp; SEO (59)</a></li>
+            <li><a href="/category/management/">Business Management (65)</a></li>
+            <li><a href="/category/technology/">Technology &amp; AI (52)</a></li>
+            <li><a href="/category/resources/">Developer Resources (67)</a></li>
+            <li><a href="/tools/">Interactive Tools (108+)</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Browser Utilities</h4>
+          <ul>
+            <li><a href="/tools/">All 108 Free Tools</a></li>
+            <li><a href="/tools/invoice.html">Invoice Generator</a></li>
+            <li><a href="/tools/gst.html">GST Calculator</a></li>
+            <li><a href="/tools/qr-studio.html">QR Code Studio</a></li>
+            <li><a href="/tools/brandkit.html">Brand Kit Generator</a></li>
+            <li><a href="/tools/utm.html">UTM Campaign Builder</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Core &amp; Legal</h4>
+          <ul>
+            <li><a href="/about-us/">About Us</a></li>
+            <li><a href="/contact-us/">Contact Us</a></li>
+            <li><a href="/privacy-policy/">Privacy Policy</a></li>
+            <li><a href="/terms-and-conditions-of-use/">Terms of Use</a></li>
+            <li><a href="/site-map/">HTML Site Directory</a></li>
+            <li><a href="/sitemap.xml">XML Sitemap</a></li>
+          </ul>
+        </div>
       </div>
-      <div>
-        <h4>Article Categories</h4>
-        <ul>
-          <li><a href="/category/marketing/">Digital Marketing &amp; SEO</a></li>
-          <li><a href="/category/management/">Business Management</a></li>
-          <li><a href="/category/technology/">Technology &amp; AI</a></li>
-          <li><a href="/category/resources/">Developer Resources</a></li>
-          <li><a href="/tools/">Interactive Tools</a></li>
-        </ul>
+      <div class="footer-bottom">
+        &copy; 2026 Shaynly. All rights reserved. &bull; High-performance static architecture deployed on Cloudflare Pages.
       </div>
-      <div>
-        <h4>Browser Utilities</h4>
-        <ul>
-          <li><a href="/tools/">All 100+ Free Tools</a></li>
-          <li><a href="/tools/invoice.html">Invoice Generator</a></li>
-          <li><a href="/tools/gst.html">GST Calculator</a></li>
-          <li><a href="/tools/qr-studio.html">QR Code Studio</a></li>
-          <li><a href="/tools/brandkit.html">Brand Kit Generator</a></li>
-          <li><a href="/tools/utm.html">UTM Campaign Builder</a></li>
-        </ul>
-      </div>
-      <div>
-        <h4>Core &amp; Legal</h4>
-        <ul>
-          <li><a href="/about-us/">About Us</a></li>
-          <li><a href="/contact-us/">Contact Us</a></li>
-          <li><a href="/privacy-policy/">Privacy Policy</a></li>
-          <li><a href="/terms-and-conditions-of-use/">Terms of Use</a></li>
-          <li><a href="/site-map/">HTML Site Directory</a></li>
-          <li><a href="/sitemap.xml">XML Sitemap</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      &copy; 2026 Shaynly. All rights reserved. &bull; High-performance static architecture deployed on Cloudflare Pages.
     </div>
   </footer>
+
+  <script>
+    (function () {
+      var toggle = document.getElementById('menu-toggle');
+      var nav = document.getElementById('primary-nav');
+      if (toggle && nav) {
+        toggle.addEventListener('click', function () {
+          toggle.setAttribute('aria-expanded', String(nav.classList.toggle('is-open')));
+        });
+        nav.querySelectorAll('a').forEach(function (link) {
+          link.addEventListener('click', function () {
+            nav.classList.remove('is-open');
+            toggle.setAttribute('aria-expanded', 'false');
+          });
+        });
+      }
+
+      var ARTICLES = [{"t":"Search Engine Positioning SEO: 2026 Guide to Rank #1 & Dominate SERPs","u":"/search-engine-positioning-seo/","c":"marketing","d":"2026-02-22"},{"t":"Google Ads for Doctors SEO Outline: Building a High-Precision Patient Acquisition Engine","u":"/google-ads-for-doctors-seo-outline/","c":"marketing","d":"2026-02-21"},{"t":"The Future of Marketing 2026: Master Visibility, Velocity & Veracity","u":"/the-future-of-marketing-2026/","c":"marketing","d":"2025-12-31"},{"t":"Why Employer Branding is Your Most Critical Organizational Capability","u":"/why-employer-branding/","c":"marketing","d":"2025-12-28"},{"t":"AdSense RPM Calculator - Professional Revenue Per Mille Tool 2026","u":"/adsense-rpm-calculator/","c":"marketing","d":"2025-12-05"},{"t":"The 4 Types of SEO: Your Ultimate Guide to Digital Dominance","u":"/4-types-of-seo/","c":"marketing","d":"2025-11-17"},{"t":"Facebook SEO & Visibility Checklist","u":"/facebook-seo-checklist/","c":"marketing","d":"2025-11-15"},{"t":"Twitter SEO & Visibility Checklist","u":"/twitter-seo-checklist/","c":"marketing","d":"2025-11-14"},{"t":"Pinterest SEO & Discoverability Checklist","u":"/pinterest-seo-checklist/","c":"marketing","d":"2025-11-13"},{"t":"LinkedIn SEO Checklist","u":"/linkedin-seo-checklist/","c":"marketing","d":"2025-11-12"},{"t":"The Ultimate Guide to Local SEO Analysis: From Invisible to Invincible","u":"/local-seo-analysis/","c":"marketing","d":"2025-10-28"},{"t":"The Architecture of Predictability: A Definitive Guide to Recurring Revenue Models","u":"/recurring-revenue-models/","c":"marketing","d":"2025-09-14"},{"t":"The Definitive Guide to Local SEO Services for Multi-Location Businesses","u":"/local-seo-services-for-multi-location-businesses/","c":"marketing","d":"2025-09-13"},{"t":"What is LinkedIn TeamLink: The Ultimate Guide to Unlocking Your Team's Network","u":"/linkedin-teamlink/","c":"marketing","d":"2025-08-26"},{"t":"30 Trending Digital Print Products","u":"/30-trending-digital-print-products/","c":"marketing","d":"2025-07-23"},{"t":"Brand Color Palette generator","u":"/brand-color-palette-generator/","c":"marketing","d":"2025-07-01"},{"t":"The Definitive Blueprint for Business Marketing Strategy","u":"/business-marketing-strategy/","c":"marketing","d":"2025-06-25"},{"t":"Local SEO Checklist: Dominate Local Search & Attract Customers","u":"/local-seo-checklist/","c":"marketing","d":"2025-05-29"},{"t":"AdSense Revenue Calculator","u":"/adsense-revenue-calculator/","c":"marketing","d":"2025-05-29"},{"t":"b2b marketing budget calculator","u":"/b2b-marketing-budget-calculator/","c":"marketing","d":"2025-05-26"},{"t":"Digital Marketing Cost Calculator: Unveiling Your Investment & ROI Potential","u":"/digital-marketing-cost-calculator/","c":"marketing","d":"2025-05-25"},{"t":"local seo services cost calculator: Your Comprehensive Calculator","u":"/local-seo-services-cost-calculator/","c":"marketing","d":"2025-05-25"},{"t":"Healthcare Keyword Research: Comprehensive interactive Guide","u":"/healthcare-keyword-research-guide/","c":"marketing","d":"2025-05-15"},{"t":"Google Ads vs Google AdSense: Interactive Timeline & Comparison","u":"/google-ads-vs-google-adsense/","c":"marketing","d":"2025-05-14"},{"t":"FAQ Schema Generator","u":"/faq-schema-generator/","c":"marketing","d":"2025-05-13"},{"t":"The Ultimate Guide to Growing Your Google Business Profile in 2026","u":"/ultimate-guide-to-growing-your-google-business-profile/","c":"marketing","d":"2025-05-10"},{"t":"Local SEO Audit: The Ultimate Guide to Boost Your Business Visibility in 2025","u":"/local-seo-audit/","c":"marketing","d":"2025-04-19"},{"t":"Brand Protection Assessment Tool: Safeguarding Your Brand","u":"/brand-protection-assessment-tool/","c":"marketing","d":"2025-03-18"},{"t":"Local SEO Rapid URL Indexer: The Ultimate Guide for 2025","u":"/local-seo-rapid-url-indexer/","c":"marketing","d":"2025-03-11"},{"t":"LinkedIn Marketing Agency Growth Hacks for 2025: B2B Lead Generation","u":"/linkedin-marketing-agency-growth/","c":"marketing","d":"2025-03-05"},{"t":"The Ultimate Guide to Brand Marketing: Best Strategies with Examples","u":"/brand-marketing/","c":"marketing","d":"2025-02-23"},{"t":"Free Branded Bill Generator","u":"/branded-bill-generator/","c":"marketing","d":"2025-02-23"},{"t":"Marketing Email Signature Designer","u":"/marketing-email-signature-designer/","c":"marketing","d":"2025-02-22"},{"t":"Branded QR Code Generator: Best and Completely Free","u":"/branded-qr-code-generator/","c":"marketing","d":"2025-02-21"},{"t":"Bangalore’s Top 5 Local SEO Tactics for E-Commerce Startups: Master Guide","u":"/top-5-local-seo-tactics-for-e-commerce-startups/","c":"marketing","d":"2025-02-20"},{"t":"How to Rank for Zero-Competition Keywords in the Health Tech Sector: The 2025 Playbook","u":"/how-to-rank-for-zero-competition-keywords/","c":"marketing","d":"2025-02-20"},{"t":"HubSpot vs Marketo – Which Saves 200+ Hours/Year? [In-Depth Case Study]","u":"/hubspot-vs-marketo-case-study/","c":"marketing","d":"2025-02-18"},{"t":"15 Essential Google Maps SEO Strategies for Local Businesses: The Expert Guide","u":"/15-essential-google-maps-seo-strategies/","c":"marketing","d":"2025-02-11"},{"t":"Why 'Experience' is the New E-A-T: Branding for Google's Latest Algorithm Update","u":"/e-a-t-and-user-experience/","c":"marketing","d":"2025-02-07"},{"t":"E-E-A-T Compliance for Global Websites: AI Content Best Practices","u":"/e-e-a-t-compliance-for-global-websites/","c":"marketing","d":"2025-02-03"},{"t":"How to Build a Personal Brand in 2025: AI-Driven Strategies for Dominance","u":"/how-to-build-a-personal-brand-in-2025-ai-driven/","c":"marketing","d":"2025-02-03"},{"t":"Marketing ROI Analyzer","u":"/marketing-roi-analyzer/","c":"marketing","d":"2025-02-02"},{"t":"10 Proven Business Marketing Strategies for Bengaluru Startups","u":"/10-business-marketing-strategies-bengaluru-startups/","c":"marketing","d":"2025-01-27"},{"t":"Marketing Project Manager Hybrid Sample Resume: The Ultimate Guide","u":"/marketing-project-manager-hybrid-sample-resume/","c":"marketing","d":"2024-10-03"},{"t":"Brand Positioning Strategy and Seth Godin's Positioning Grid","u":"/seth-godins-positioning-grid/","c":"marketing","d":"2024-10-02"},{"t":"Ethical Considerations in Healthcare Advertising","u":"/ethical-considerations-in-healthcare-advertising/","c":"marketing","d":"2024-09-17"},{"t":"Patient-Centric Marketing: Putting the Patient First","u":"/patient-centric-marketing-putting-the-patient-first/","c":"marketing","d":"2024-09-06"},{"t":"Creating Effective Patient Referral Programs: A Comprehensive Guide","u":"/creating-effective-patient-referral-programs/","c":"marketing","d":"2024-09-03"},{"t":"Email Marketing Strategies for Patient Retention: A Comprehensive Guide","u":"/email-marketing-strategies-for-patient-retention/","c":"marketing","d":"2024-09-03"},{"t":"Building Trust: Content Marketing for Healthcare Organizations","u":"/content-marketing-for-healthcare-organizations/","c":"marketing","d":"2024-09-02"},{"t":"Social Media Marketing in Healthcare: Dos and Don'ts","u":"/social-media-marketing-in-healthcare-dos-and-donts/","c":"marketing","d":"2024-09-02"},{"t":"Healthcare SEO Best Practices for Small Practices","u":"/healthcare-seo-best-practices-for-small-practices/","c":"marketing","d":"2024-08-17"},{"t":"Patient acquisition strategies for Healthcare Practice Growth","u":"/patient-acquisition-strategies/","c":"marketing","d":"2024-08-17"},{"t":"8 Common Mistakes Hurting Your Personal Brand in Healthcare","u":"/8-common-mistakes-hurting-your-personal-brand-in-healthcare/","c":"marketing","d":"2024-06-21"},{"t":"Go-To-Market Strategy: Maximizing Success in Product Launches","u":"/go-to-market-strategy/","c":"marketing","d":"2024-02-28"},{"t":"Marketing Strategy Challenges Developing a marketing budget","u":"/marketing-strategy-challenges-developing-a-marketing-budget/","c":"marketing","d":"2024-02-18"},{"t":"Marketing Strategy Challenges Product Marketing ROI","u":"/marketing-strategy-challenges-product-marketing-roi/","c":"marketing","d":"2024-02-18"},{"t":"Marketing Strategy Challenges Hiring Talents","u":"/marketing-strategy-challenges-hiring-talents/","c":"marketing","d":"2024-02-18"},{"t":"Marketing Strategy Challenges Generating Leads","u":"/marketing-strategy-challenges-generating-leads/","c":"marketing","d":"2024-02-18"},{"t":"Startup Booted Fundraising Strategy: How Founders Raise Without Losing Control in 2026","u":"/startup-booted-fundraising-strategy/","c":"management","d":"2026-05-13"},{"t":"101+ Creative Fundraising Ideas for 2026: The Ultimate High-Margin Guide for Nonprofits & Schools","u":"/101-creative-fundraising-ideas-for-2026/","c":"management","d":"2026-02-20"},{"t":"Creative Agency Business Model Revenue Structure: Engineering Profit with Lean Six Sigma","u":"/creative-agency-business-model-revenue-structure/","c":"management","d":"2026-02-19"},{"t":"Particle Animation Generator - Customize Your Website Hero","u":"/particle-animation-generator/","c":"management","d":"2025-11-02"},{"t":"The Logo Color Extractor","u":"/logo-color-extractor/","c":"management","d":"2025-10-07"},{"t":"LinkedIn SSI Score: From Metric to Mandate The Definitive Guide","u":"/linkedin-ssi/","c":"management","d":"2025-08-22"},{"t":"The Obsolete Funnel: How 4S Behaviors Are Redefining the Modern Consumer Journey","u":"/4s-behaviors-redefining-the-modern-consumer-journey/","c":"management","d":"2025-08-18"},{"t":"Sitemap Generator","u":"/sitemap-generator/","c":"management","d":"2025-07-20"},{"t":"Image Format Converter","u":"/image-format-converter/","c":"management","d":"2025-07-19"},{"t":"Color Contrast Checker","u":"/color-contrast-checker/","c":"management","d":"2025-07-18"},{"t":"The Ultimate Guide to LinkedIn Sales Navigator","u":"/linkedin-sales-navigator/","c":"management","d":"2025-06-14"},{"t":"Practice Efficiency Calculator","u":"/practice-efficiency-calculator/","c":"management","d":"2025-04-05"},{"t":"Patient Lifetime Value Calculator (PLV Calculator)","u":"/patient-lifetime-value-calculator/","c":"management","d":"2025-04-05"},{"t":"Business Card Generator: Create Stunning Cards Instantly","u":"/business-card-generator/","c":"management","d":"2025-04-04"},{"t":"AI Driven ERP Systems Future of Nusaker","u":"/ai-driven-erp-systems-future-of-nusaker/","c":"management","d":"2025-03-30"},{"t":"Compensation Management Navigating Employee Rewards: The Ultimate Guide in 2026","u":"/compensation-management/","c":"management","d":"2025-03-25"},{"t":"Brand Protection: A Comprehensive Guide for Business","u":"/brand-protection/","c":"management","d":"2025-02-23"},{"t":"Business Growth Calculator","u":"/business-growth-calculator/","c":"management","d":"2025-02-16"},{"t":"Smart Investment Calculator","u":"/smart-investment-calculator/","c":"management","d":"2025-02-16"},{"t":"Loan EMI Calculator with Comparison","u":"/loan-emi-calculator/","c":"management","d":"2025-02-11"},{"t":"Creative Text Animation Effects: Live Preview & Customization","u":"/creative-text-animation-effects/","c":"management","d":"2025-02-07"},{"t":"Crisis Management Consulting for Healthcare Brands 2025","u":"/crisis-management-consulting-for-healthcare-brands/","c":"management","d":"2025-02-01"},{"t":"Fluent Marketing Lifecycle Management: A Comprehensive Guide","u":"/fluent-marketing-lifecycle-management/","c":"management","d":"2024-10-02"},{"t":"Reputation Management for Healthcare Providers: Comprehensive Guide","u":"/reputation-management-for-healthcare-providers/","c":"management","d":"2024-09-12"},{"t":"Crisis Communication Strategies for Healthcare Organizations: A Comprehensive Guide","u":"/crisis-communication-strategies-for-healthcare-organizations/","c":"management","d":"2024-09-11"},{"t":"Managing Healthcare Teams: 10 Proven Strategies for Success","u":"/managing-healthcare-teams-proven-strategies/","c":"management","d":"2024-08-27"},{"t":"The Role of Healthcare Operations Management in Enhancing Patient Care","u":"/role-of-healthcare-operations-management/","c":"management","d":"2024-08-27"},{"t":"9 Effective Client Management: Building Business Success","u":"/effective-client-management/","c":"management","d":"2024-08-27"},{"t":"Accounts Receivable Aging Calculator","u":"/accounts-receivable-aging-calculator/","c":"management","d":"2024-08-22"},{"t":"Appointment Scheduling Efficiency Calculator","u":"/appointment-scheduling-efficiency-calculator/","c":"management","d":"2024-08-22"},{"t":"Patient Satisfaction Strategies for Healthcare Providers","u":"/patient-satisfaction-strategies-for-healthcare-providers/","c":"management","d":"2024-08-18"},{"t":"The Ultimate Guide to Marketing Management: From Theory to Practice","u":"/the-ultimate-guide-to-marketing-management/","c":"management","d":"2024-04-22"},{"t":"Virtual Address for Business: Unlocking the Power of Virtual Business Address [VBA]","u":"/virtual-business-addresses/","c":"management","d":"2024-04-02"},{"t":"Navigating the Landscape of Misleading Food Labels","u":"/the-landscape-of-misleading-food-labels/","c":"management","d":"2024-03-28"},{"t":"Exploring Phytochemicals and Their Crucial Role in Health","u":"/phytochemicals-and-their-crucial-role-in-health/","c":"management","d":"2024-03-28"},{"t":"Vendor Management System: Navigating the Landscape of Efficient Operations","u":"/vendor-management-system-navigating-operations/","c":"management","d":"2024-01-02"},{"t":"How many NIMS Management characteristics are there","u":"/how-many-nims-management-characteristics-are-there/","c":"management","d":"2024-01-02"},{"t":"The Waste Management Open: A Golfing Extravaganza with a Green Heart","u":"/waste-management-open/","c":"management","d":"2024-01-02"},{"t":"Credence Resource Management: Navigating Business Success","u":"/credence-resource-management/","c":"management","d":"2024-01-02"},{"t":"How to Get Into Project Management","u":"/how-to-get-into-project-management/","c":"management","d":"2024-01-01"},{"t":"Order of Operations Calculator: Mastering the Math Puzzle","u":"/order-of-operations-calculator/","c":"management","d":"2024-01-01"},{"t":"Mastering the Art of Resource Management: A Comprehensive Guide","u":"/mastering-the-art-of-resource-management/","c":"management","d":"2023-12-30"},{"t":"Navigating Change Management process: A Comprehensive Guide to Successful Change Management in Organizations","u":"/navigating-the-change-management-process/","c":"management","d":"2023-12-30"},{"t":"Contract Lifecycle Management: Navigating Business Efficiency","u":"/contract-lifecycle-management/","c":"management","d":"2023-12-30"},{"t":"Quality Management System: Ensuring Excellence Every Step of the Way","u":"/quality-management-system/","c":"management","d":"2023-12-30"},{"t":"How to Merge Cells in Excel","u":"/how-to-merge-cells-in-excel/","c":"management","d":"2023-12-27"},{"t":"How to enable and disable macros in Excel","u":"/how-to-enable-and-disable-macros-in-excel/","c":"management","d":"2023-12-27"},{"t":"How to Find Duplicates in Excel","u":"/how-to-find-duplicates-in-excel/","c":"management","d":"2023-12-27"},{"t":"How to Separate Names in Excel","u":"/how-to-separate-names-in-excel/","c":"management","d":"2023-12-26"},{"t":"Prosci Change Management: Navigating Organizational Transformations","u":"/prosci-change-management/","c":"management","d":"2023-12-22"},{"t":"Business Management and Administration: Navigating the Corporate Landscape","u":"/business-management-and-administration/","c":"management","d":"2023-12-22"},{"t":"Transportation Management System: Navigating Efficiency in Logistics","u":"/transportation-management-system-efficiency-logistics/","c":"management","d":"2023-12-22"},{"t":"Smartsheet Pricing: Navigating the Cost Landscape with Confidence","u":"/smartsheet-pricing-navigating-cost-with-confidence/","c":"management","d":"2023-12-22"},{"t":"Inventory Management System: Streamlining Business Operations","u":"/inventory-management-system/","c":"management","d":"2023-12-22"},{"t":"Introduction to Service Management: Step by step guide","u":"/introduction-to-service-management/","c":"management","d":"2023-12-21"},{"t":"Compensation Management: Navigating the Terrain of Employee Rewards","u":"/compensation-management-navigating-employee-rewards/","c":"management","d":"2023-12-21"},{"t":"Client Management: Nurturing Relationships for Business Success","u":"/client-management-relationships-for-business-success/","c":"management","d":"2023-12-21"},{"t":"Performance Management Systems: Navigating Success in the Modern Workplace","u":"/performance-management-systems/","c":"management","d":"2023-12-21"},{"t":"Distribution Management: Navigating the Supply Chain","u":"/distribution-management-navigating-the-supply-chain/","c":"management","d":"2023-12-21"},{"t":"Nature's Embrace: The Vital Connection Between Humans and the Natural World","u":"/connection-between-humans-and-the-natural-world/","c":"management","d":"2023-12-12"},{"t":"Quantum Computing for Materials Science","u":"/quantum-computing-for-materials-science/","c":"management","d":"2023-10-05"},{"t":"Medical billing and coding: Your Gateway to Healthcare Revenue Optimization","u":"/medical-billing-and-coding-in-healthcare/","c":"management","d":"2023-10-04"},{"t":"Eosinophilic Esophagitis ICD-10 Codes","u":"/eosinophilic-esophagitis-icd-10-codes/","c":"management","d":"2023-10-04"},{"t":"Ureteroscopy CPT Code: Navigating the Coding Maze","u":"/ureteroscopy-cpt-code/","c":"management","d":"2023-10-03"},{"t":"Lipoma ICD 10 Codes and Their Significance","u":"/lipoma-icd-10-codes/","c":"management","d":"2023-10-03"},{"t":"How to Add Your Website to Google Search: Complete 24-48 Hour Indexing Guide","u":"/how-to-add-your-website-to-google-search/","c":"technology","d":"2026-01-29"},{"t":"The 90-Day Digital Transformation 2.0: Navigating the 2026 Digital Cliff","u":"/the-90-day-digital-transformation/","c":"technology","d":"2026-01-28"},{"t":"Google AI Agentic Search Has \"Hijacked\" Local Search 2026","u":"/google-ai-agentic-search/","c":"technology","d":"2026-01-27"},{"t":"The UCP Revolution: How Google's Universal Commerce Protocol is Changing E-Commerce Forever","u":"/ucp-revolution-googles-universal-commerce-protocol/","c":"technology","d":"2026-01-26"},{"t":"Gmail Filtering Broken? Why Your Primary Inbox is Flooded","u":"/gmail-filtering-broken/","c":"technology","d":"2026-01-24"},{"t":"Manus AI Agent: The Dawn of Truly Autonomous Artificial Intelligence in 2026","u":"/manus-ai-agent/","c":"technology","d":"2026-01-12"},{"t":"Business Valuation Tool & DCF Model (Free Tool)","u":"/business-valuation-tool/","c":"technology","d":"2025-12-16"},{"t":"The GBP Flywheel: Your Ultimate Guide to Google Business Profile Organic Growth","u":"/google-business-profile-organic-growth/","c":"technology","d":"2025-10-31"},{"t":"Comet vs Atlas: The AI Browser Revolution | Perplexity AI vs ChatGPT OpenAI Comparison","u":"/comet-vs-atlas/","c":"technology","d":"2025-10-25"},{"t":"Google vs Perplexity: The Complete Guide to the Future of Search","u":"/google-vs-perplexity/","c":"technology","d":"2025-10-20"},{"t":"Comet Browser Download (Limited Time Only)","u":"/comet-browser-download/","c":"technology","d":"2025-10-16"},{"t":"Comet Browser Perplexity Review 2025: The AI-Powered Future of Web Browsing","u":"/comet-browser/","c":"technology","d":"2025-10-12"},{"t":"Google AdSense Revenue: Your Comprehensive Guide to Earnings & Optimization 2026","u":"/google-adsense-revenue/","c":"technology","d":"2025-09-17"},{"t":"Stop Brand Theft: Report Trademark Infringement on Google Ads","u":"/report-trademark-infringement-on-google-ads/","c":"technology","d":"2025-09-16"},{"t":"Your Browser's Smartest Tool: Mastering \"Search Google or Type a URL\"","u":"/search-google-or-type-a-url/","c":"technology","d":"2025-09-14"},{"t":"The No-Code Guide to Offering Branded Cost Calculators","u":"/branded-cost-calculators/","c":"technology","d":"2025-09-10"},{"t":"Google Opal: A 360° Strategic Analysis","u":"/google-opal/","c":"technology","d":"2025-08-06"},{"t":"5 best practices for google maps and seo","u":"/5-best-practices-for-google-maps-and-seo/","c":"technology","d":"2025-06-26"},{"t":"Google Flow: The Future of AI Storytelling","u":"/google-flow/","c":"technology","d":"2025-06-14"},{"t":"Google Marketing Live 2025: Anticipating the Next Evolution of Ads","u":"/google-marketing-live-2025/","c":"technology","d":"2025-06-04"},{"t":"Google IO 2025: The Future Unveiled - Key Announcements","u":"/google-io-2025-the-future-unveiled-key-announcements/","c":"technology","d":"2025-05-22"},{"t":"Mastering Google Search Console","u":"/mastering-google-search-console/","c":"technology","d":"2025-05-20"},{"t":"Predictive Analytics for Hospital Readmission Reduction: A Comprehensive Guide","u":"/predictive-analytics-for-hospital-readmission-reduction/","c":"technology","d":"2025-04-21"},{"t":"AI-Driven Healthcare Fraud Detection Solutions: The 2026 Comprehensive Guide","u":"/ai-driven-healthcare-fraud-detection-solutions/","c":"technology","d":"2025-04-21"},{"t":"Query Relaxation and Scoping As part of Semantic Search Optimization: The Ultimate Guide in 2026","u":"/query-relaxation-and-scoping-as-part-of-semantic-search/","c":"technology","d":"2025-03-25"},{"t":"Discord Banners How They Benefit Gamers Effortlessly : The Ultimate Guide in 2025","u":"/discord-banners-how-they-benefit-gamers-effortlessly-the-ultimate-guide-in-2025/","c":"technology","d":"2025-03-25"},{"t":"Brand Protection Strategies for Digital Businesses: A Complete Guide","u":"/brand-protection-strategies/","c":"technology","d":"2025-03-23"},{"t":"OmniHuman-1: Boost Your Search Ranking with AI-Generated Video Content","u":"/omnihuman-1/","c":"technology","d":"2025-02-08"},{"t":"Digital Privacy: Protecting Your Personal Information","u":"/digital-privacy-protecting-your-personal-information/","c":"technology","d":"2024-12-11"},{"t":"The Power of Quantum Cryptography: Unbreakable Security","u":"/the-power-of-quantum-cryptography-unbreakable-security/","c":"technology","d":"2024-10-10"},{"t":"AI in Finance: Enhancing Investment and Trading","u":"/ai-in-finance-enhancing-investment-and-trading/","c":"technology","d":"2024-10-06"},{"t":"The Change Healthcare Cyber Attack: A Comprehensive Overview","u":"/the-change-healthcare-cyber-attack/","c":"technology","d":"2024-10-02"},{"t":"Neuroplasticity: Harnessing the Power of Brain Rewiring","u":"/power-of-neuroplasticity/","c":"technology","d":"2024-03-28"},{"t":"Unveiling the Role of the Gut Microbiome in the Immune System","u":"/role-of-the-gut-microbiome-in-the-immune-system/","c":"technology","d":"2024-03-28"},{"t":"Apple's A18 Pro Chip: A Revolutionary Leap in On-Device AI Technology","u":"/apples-a18-pro-chip/","c":"technology","d":"2024-03-25"},{"t":"Cold Storage for Cryptocurrency: Keeping Assets Secure","u":"/cold-storage-for-cryptocurrency-keeping-assets-secure/","c":"technology","d":"2023-10-13"},{"t":"Concept of Edge Computing: Bringing Processing Closer to Data","u":"/concept-of-edge-computing/","c":"technology","d":"2023-10-05"},{"t":"AutoGPT: Revolutionizing Future Applications with AI","u":"/autogpt-revolutionizing-automotive-applications-with-ai/","c":"technology","d":"2023-06-04"},{"t":"AutoML with Databricks: Simplifying Machine Learning Workflow","u":"/automl-with-databricks/","c":"technology","d":"2023-06-03"},{"t":"Edge ML: Unlocking the best Power of Machine Learning","u":"/edge-ml-the-power-of-machine-learning/","c":"technology","d":"2023-06-03"},{"t":"Unleashing the Power of Chat GPT Playground: Unlock the Capabilities of an Advanced AI Language Model","u":"/unleashing-the-power-of-chat-gpt-playground/","c":"technology","d":"2023-06-03"},{"t":"Best Machine Learning Fundamentals","u":"/best-machine-learning-fundamentals/","c":"technology","d":"2023-05-23"},{"t":"Introduction to Artificial Intelligence #1 powerful guide","u":"/introduction-to-artificial-intelligence/","c":"technology","d":"2023-05-23"},{"t":"Tax Return Filing in India: Complete Guide","u":"/tax-return-filing-in-india-complete-guide/","c":"technology","d":"2023-05-11"},{"t":"NVIDIA: What exactly does NVIDIA do?","u":"/nvidia-what-exactly-does-nvidia-do/","c":"technology","d":"2023-05-09"},{"t":"AgentGPT: The Best of AI-Powered Conversations","u":"/agentgpt-the-best-of-ai-powered-conversations/","c":"technology","d":"2023-05-09"},{"t":"Sproutgigs: Best Freelance Platform for Job Seekers and Employers","u":"/sproutgigs-best-freelance-platform-for-job-seekers-and-employers/","c":"technology","d":"2023-05-09"},{"t":"Best No Code Automation Tools: The Future of Business Automation","u":"/best-no-code-automation-tools-the-future-of-business-automation/","c":"technology","d":"2023-05-09"},{"t":"Best Data Scraping Tools Chrome Extension: A Complete Guide","u":"/best-data-scraping-tools-chrome-extension-a-complete-guide/","c":"technology","d":"2023-05-09"},{"t":"What is Google Search Console? 1 best Guide","u":"/what-is-google-search-console-1-best-guide/","c":"technology","d":"2023-05-09"},{"t":"Sambanova: Revolutionize Your Business Operations with Sambanova's Powerful AI Solutions","u":"/sambanova-ai/","c":"technology","d":"2023-03-21"},{"t":"Healthcare :- The Ultimate Guide to Navigate the Health care System 2023","u":"/healthcare/","c":"technology","d":"2023-02-02"},{"t":"CSS Pattern Generator","u":"/css-pattern-generator/","c":"resources","d":"2025-11-08"},{"t":"Markdown to HTML Converter","u":"/markdown-to-html-converter/","c":"resources","d":"2025-07-21"},{"t":"Agency Website Templates for Digital Marketing Agencies, Startups, SaaS Products","u":"/agency-website-templates/","c":"resources","d":"2025-03-27"},{"t":"CSS Background Animation Generator 2026","u":"/css-background-animation-generator/","c":"resources","d":"2025-03-19"},{"t":"Mastering UI Graphics: Enhancing User Experience Through Visual Design","u":"/mastering-ui-graphics-learning-resource/","c":"resources","d":"2025-02-18"},{"t":"Free CSS Button Style Generator: Create Custom Buttons Instantly","u":"/css-button-style-generator/","c":"resources","d":"2025-02-14"},{"t":"Random CSS Animation Generator","u":"/random-css-animation-generator/","c":"resources","d":"2025-02-07"},{"t":"Harnessing the Power of Fonts and Typography: Shaping Design and User Experience","u":"/fonts-and-typography-resource/","c":"resources","d":"2025-01-07"},{"t":"What Does Standing on Business Mean: The Ultimate Guide","u":"/what-does-standing-on-business-mean/","c":"resources","d":"2024-10-03"},{"t":"A list of awesome beginners-friendly projects.","u":"/a-list-of-awesome-beginners-friendly-projects/","c":"resources","d":"2024-05-20"},{"t":"The Designer's Toolkit: Insider Picks for Game-Changing Tools","u":"/the-designers-toolkit/","c":"resources","d":"2024-04-28"},{"t":"Building Bonds: A Guide on How to Connect with Your Kids","u":"/guide-on-how-to-connect-with-your-kids/","c":"resources","d":"2024-03-28"},{"t":"How to create a drop down list in excel: Your Guide to Taming Excel Chaos","u":"/how-to-create-a-drop-down-list-in-excel/","c":"resources","d":"2023-12-27"},{"t":"How to Freeze a Row in Excel 2026","u":"/how-to-freeze-a-row-in-excel-microsoft/","c":"resources","d":"2023-12-26"},{"t":"Medicare Preferred Provider Organization (PPO) Plan For Healthcare Providers: A Comprehensive Guide To Medical Billing.","u":"/medicare-preferred-provider-organization/","c":"resources","d":"2023-10-31"},{"t":"Medical Code Sets Used In Healthcare Services: A Comprehensive Guide To Medical Billing.","u":"/medical-code-sets-used-in-healthcare-services/","c":"resources","d":"2023-10-31"},{"t":"Qualified Medicare Beneficiary (QMB): A Comprehensive Guide to Medical Billing","u":"/qualified-medicare-beneficiary-qmb/","c":"resources","d":"2023-10-31"},{"t":"Unveiling Awesome Lists: A Treasure Trove of Knowledge","u":"/treasure-trove-of-knowledge/","c":"resources","d":"2023-10-24"},{"t":"ICD-10 Codes for Bladder Cancer: A Comprehensive Guide","u":"/icd-10-codes-for-bladder-cancer/","c":"resources","d":"2023-10-04"},{"t":"Unleashing the Creative Power of HTML5 Canvas","u":"/unleashing-the-creative-power-of-html5-canvas/","c":"resources","d":"2023-09-25"},{"t":"HTML5 Video Element: Enhancing the Multimedia Experience","u":"/html5-video-element-enhancing-the-multimedia-experienc/","c":"resources","d":"2023-09-20"},{"t":"Exploring the Rich World of HTML5: New Features and Enhancements","u":"/exploring-html5-new-features-and-enhancements/","c":"resources","d":"2023-09-20"},{"t":"Semantic HTML vs. CSS: Striking the Balance","u":"/semantic-html-vs-css-striking-the-balance/","c":"resources","d":"2023-09-19"},{"t":"Understanding the Power of Semantic HTML Elements","u":"/understanding-the-power-of-semantic-html-elements/","c":"resources","d":"2023-09-19"},{"t":"Understanding Responsive Tables in HTML","u":"/understanding-responsive-tables-in-html/","c":"resources","d":"2023-09-19"},{"t":"HTML Table Attributes: A Comprehensive Guide","u":"/html-table-attributes-a-comprehensive-guide/","c":"resources","d":"2023-09-18"},{"t":"Mastering HTML Tables: Building Structured and Accessible Data Displays","u":"/mastering-html-tables/","c":"resources","d":"2023-09-18"},{"t":"Best Practices for HTML Forms: Creating User-Friendly and Accessible Web Experiences","u":"/best-practices-for-html-forms-creating-user-friendly/","c":"resources","d":"2023-09-18"},{"t":"Designing Effective HTML Forms: A Comprehensive Guide","u":"/designing-effective-html-forms-a-comprehensive-guide/","c":"resources","d":"2023-09-18"},{"t":"Mastering HTML Form Validation: Ensuring Data Accuracy and User-Friendly Experiences","u":"/mastering-html-form-validation-ensuring-data-accuracy/","c":"resources","d":"2023-09-18"},{"t":"Exploring the Power and Versatility of HTML Forms","u":"/exploring-the-power-and-versatility-of-html-forms/","c":"resources","d":"2023-09-18"},{"t":"HTML vs. CSS: Unveiling the Dynamic Duo of Web Development","u":"/html-vs-css/","c":"resources","d":"2023-09-18"},{"t":"Understanding HTML Syntax: Building the Foundation of Web Pages","u":"/demystifying-html-syntax/","c":"resources","d":"2023-09-18"},{"t":"Exploring HTML Elements: A Comprehensive Guide","u":"/exploring-html-elements-a-comprehensive-guide/","c":"resources","d":"2023-09-18"},{"t":"A Beginner's Guide to HTML Coding","u":"/a-beginners-guide-to-html-coding/","c":"resources","d":"2023-09-15"},{"t":"Mastering Technical Interview Questions: A Curated Compilation","u":"/technical-interview-questions/","c":"resources","d":"2023-08-15"},{"t":"Collection of Firebase Resources: Navigating the World of Firebase","u":"/collection-of-firebase-resources/","c":"resources","d":"2023-08-14"},{"t":"Discovering the Power of Home Assistant: Your Guide to Open-Source Home Automation","u":"/guide-to-open-source-home-automation/","c":"resources","d":"2023-08-14"},{"t":"The Ultimate Compilation of Flutter Resources: Libraries, Tools, Tutorials, Articles, and More","u":"/compilation-of-flutter-resources/","c":"resources","d":"2023-08-14"},{"t":"Exploring Programming Concepts: A Comprehensive List of programming Language Books","u":"/list-of-programming-language-books/","c":"resources","d":"2023-08-14"},{"t":"The Ultimate list of Awesome ChatGPT Prompts","u":"/ultimate-list-of-awesome-chatgpt-prompts/","c":"resources","d":"2023-08-14"},{"t":"An Awesome & Curated List of Best Applications and Tools for Windows","u":"/list-of-best-applications-and-tools-for-windows/","c":"resources","d":"2023-08-13"},{"t":"Learn Computer Architecture: Forks and Cows- Chapter-6","u":"/learn-computer-architecture-forks-and-cows/","c":"resources","d":"2023-08-12"},{"t":"Learn Computer Architecture: Translator in Your Computer- Chapter-5","u":"/translator-in-your-computer/","c":"resources","d":"2023-08-12"},{"t":"Learn Computer Architecture: Becoming an Elf-Lord- Chapter-4","u":"/learn-computer-architecture-becoming-an-elf-lord/","c":"resources","d":"2023-08-12"},{"t":"Learn Computer Architecture: How to run a Program- Chapter-3","u":"/how-to-run-a-program/","c":"resources","d":"2023-08-12"},{"t":"Learn Computer Architecture: CPU Multitasking- Chapter-2","u":"/computer-architecture-cpu-multitasking/","c":"resources","d":"2023-08-12"},{"t":"Learn Computer Architecture: From Code to Kernel- Basics- 1","u":"/computer-architecture-basics/","c":"resources","d":"2023-08-12"},{"t":"Free Software Development Resources: Unleash Your Creativity with Clojure, Dart, Flutter, Elixir, Erlang, F#, and Java","u":"/free-software-development-resources/","c":"resources","d":"2023-08-11"},{"t":"Your Ultimate Free Training Resource for C/C++","u":"/free-training-resource-for-c-c/","c":"resources","d":"2023-08-11"},{"t":"Machine Learning for Beginners - A Curriculum","u":"/machine-learning-for-beginners-a-curriculum/","c":"resources","d":"2023-08-07"},{"t":"Data Science for Beginners - A Curriculum","u":"/data-science-for-beginners/","c":"resources","d":"2023-08-07"},{"t":"Artificial Intelligence for Beginners - A Curriculum","u":"/artificial-intelligence-for-beginners/","c":"resources","d":"2023-08-07"},{"t":"A Catalog of Self-Hosted Free Software Network Services and Web Applications","u":"/self-hosted-free-software/","c":"resources","d":"2023-08-06"},{"t":"Empowering Frontline Engineering Managers: Essential Resources and Strategies","u":"/frontline-engineering-managers/","c":"resources","d":"2023-08-06"},{"t":"Collection of resources for frontend web developers","u":"/collection-of-resources-for-frontend-web-developers/","c":"resources","d":"2023-08-04"},{"t":"A curated list of Generative AI projects, tools, artworks, and models","u":"/list-of-generative-ai-projects-artworks-and-models/","c":"resources","d":"2023-08-03"},{"t":"Elevating Web Design: A Guide Through HTML & CSS Templates, Frameworks, Methodologies, and Animations","u":"/html-css-templates-frameworks/","c":"resources","d":"2023-08-02"},{"t":"Navigating the Design Galaxy: Unveiling Best Vectors, Clip Art, and Product Mockups","u":"/design-galaxy-vectors-clip-art-and-product-mockups/","c":"resources","d":"2023-08-02"},{"t":"A Comprehensive Guide to Free Stock Resources for Your Projects","u":"/free-stock-resources/","c":"resources","d":"2023-08-02"},{"t":"Favicons and Icon Fonts: Crafting Amazing Visual Identity","u":"/favicons-and-icon-fonts/","c":"resources","d":"2023-08-02"},{"t":"Unveiling a World of Design: Navigating Logo Resources and Creation Tools","u":"/logo-resources-and-creation-tools/","c":"resources","d":"2023-08-02"},{"t":"Discover a World of Icons: A Comprehensive Guide","u":"/discover-a-world-of-icons-a-comprehensive-guide/","c":"resources","d":"2023-08-02"},{"t":"Exploring the Fascinating World of Colors","u":"/exploring-the-fascinating-world-of-colors/","c":"resources","d":"2023-08-02"},{"t":"Best Free Scientific Calculator","u":"/best-free-scientific-calculator/","c":"resources","d":"2023-05-09"},{"t":"Best Free Compound Interest Calculator","u":"/compound-interest-calculator/","c":"resources","d":"2023-05-04"},{"t":"Best free online Percent difference calculator","u":"/best-free-online-percent-difference-calculator/","c":"resources","d":"2023-05-04"}];
+      var TOOLS = [{"t":"Accounts Receivable Aging Calculator","u":"/tools/accounts-receivable-aging-calculator.html","c":"Business & Finance"},{"t":"Advanced AdSense Revenue Calculator","u":"/tools/adsense-revenue-calculator.html","c":"Marketing & SEO"},{"t":"Advanced Barcode & QR Code Generator","u":"/tools/barcode-qr-code-generator.html","c":"Design & Development"},{"t":"Advanced Breakeven & Margin of Safety Calculator","u":"/tools/breakeven-calculator.html","c":"Business & Finance"},{"t":"Advanced Business Compound Interest Calculator","u":"/tools/business-compound-interest-calculator.html","c":"Business & Finance"},{"t":"Advanced Business Credit Card Payoff Calculator","u":"/tools/business-credit-card-payoff-calculator.html","c":"Business & Finance"},{"t":"Advanced Business DTI and DSCR Calculator","u":"/tools/business-dti-dscr-calculator.html","c":"Business & Finance"},{"t":"Advanced Business Loan Comparison Calculator","u":"/tools/business-loan-comparison-calculator.html","c":"Business & Finance"},{"t":"Advanced Business Valuation Tool","u":"/tools/business-valuation-tool.html","c":"Business & Finance"},{"t":"Advanced CSS Pattern Generator","u":"/tools/css-pattern-generator.html","c":"Design & Development"},{"t":"Advanced Crowdfunding Calculator","u":"/tools/crowdfunding-calculator.html","c":"Business & Finance"},{"t":"Advanced Dynamic Commission Calculator","u":"/tools/dynamic-commission-calculator.html","c":"Business & Finance"},{"t":"Advanced Dynamic Pricing Simulator","u":"/tools/dynamic-pricing-simulator.html","c":"Business & Finance"},{"t":"Advanced EOQ Finder","u":"/tools/economic-order-quantity-eoq-finder.html","c":"Business & Finance"},{"t":"Advanced Equipment ROI Calculator","u":"/tools/equipment-roi-calculator.html","c":"Business & Finance"},{"t":"Advanced Financial Goal Planner & Investment Calculator","u":"/tools/financial-goal-planner.html","c":"Business & Finance"},{"t":"Advanced Image Format Converter","u":"/tools/image-format-converter.html","c":"Productivity & Management"},{"t":"Advanced Inventory Holding Cost Calculator","u":"/tools/inventory-holding-cost-calculator.html","c":"Business & Finance"},{"t":"Advanced Lease vs. Buy Analyzer","u":"/tools/lease-vs-buy-analyzer.html","c":"Business & Finance"},{"t":"Advanced Loan EMI Calculator with Comparison","u":"/tools/loan-emi-calculator.html","c":"Business & Finance"},{"t":"Advanced Local SEO Cost Calculator","u":"/tools/local-seo-cost-calculator.html","c":"Marketing & SEO"},{"t":"Advanced Markdown to HTML Converter","u":"/tools/markdown-to-html-converter.html","c":"Design & Development"},{"t":"Advanced Marketing ROI Analyzer","u":"/tools/marketing-roi-analyzer.html","c":"Marketing & SEO"},{"t":"Advanced PTO Accrual Calculator","u":"/tools/pto-accrual-calculator.html","c":"Business & Finance"},{"t":"Advanced Patient Lifetime Value (PLV) Calculator with PDF Download","u":"/tools/patient-lifetime-value-calculator.html","c":"Business & Finance"},{"t":"Advanced Production Cost Splitter","u":"/tools/production-cost-splitter.html","c":"Productivity & Management"},{"t":"Advanced Reorder Point Calculator","u":"/tools/reorder-point-calculator.html","c":"Business & Finance"},{"t":"Advanced SaaS Metrics Dashboard","u":"/tools/saas-metrics-dashboard.html","c":"Business & Finance"},{"t":"Advanced Sitemap Generator","u":"/tools/sitemap-generator.html","c":"Productivity & Management"},{"t":"Advanced Timezone Overlap Finder","u":"/tools/timezone-overlap-finder.html","c":"Productivity & Management"},{"t":"Advanced YouTube SEO Checklist","u":"/tools/youtube-seo-checklist.html","c":"Marketing & SEO"},{"t":"Appointment Scheduling Efficiency Calculator","u":"/tools/appointment-scheduling-efficiency-calculator.html","c":"Business & Finance"},{"t":"B2B Marketing Budget Calculator","u":"/tools/b2b-marketing-budget-calculator.html","c":"Marketing & SEO"},{"t":"Brand Color Palette Generator","u":"/tools/brand-color-palette-generator.html","c":"Design & Development"},{"t":"Brand Kit Generator","u":"/tools/brandkit.html","c":"Design & Development"},{"t":"Brand Voice & Tone Guide","u":"/tools/brand-profile.html","c":"Marketing & SEO"},{"t":"Branded QR Code Generator","u":"/tools/branded-qr-code-generator.html","c":"Design & Development"},{"t":"Business Card Designer","u":"/tools/bizcard.html","c":"Design & Development"},{"t":"Business Card Generator Pro","u":"/tools/business-card-generator-pro.html","c":"Productivity & Management"},{"t":"Business Growth Calculator","u":"/tools/business-growth-calculator.html","c":"Business & Finance"},{"t":"Button Style Generator","u":"/tools/button-style-generator.html","c":"Design & Development"},{"t":"Client Lead Tracker","u":"/tools/tracker.html","c":"Productivity & Management"},{"t":"Client-Side Image Converter","u":"/tools/imagetool.html","c":"Design & Development"},{"t":"Color Palette Memory","u":"/tools/color-palette-memory.html","c":"Design & Development"},{"t":"Comprehensive Brand Protection Assessment Tool","u":"/tools/brand-protection-assessment-tool.html","c":"Productivity & Management"},{"t":"Content Calendar Planner","u":"/tools/calendar.html","c":"Marketing & SEO"},{"t":"Creative Text Animation Effects","u":"/tools/creative-text-animation-effects.html","c":"Productivity & Management"},{"t":"Digital Marketing Cost Calculator","u":"/tools/digital-marketing-cost-calculator.html","c":"Marketing & SEO"},{"t":"Digital Marketing Maturity Audit","u":"/tools/readiness.html","c":"Marketing & SEO"},{"t":"Dynamic Burn Rate Runway Calculator","u":"/tools/startup-burn-rate-runway-calculator.html","c":"Business & Finance"},{"t":"Email Signature","u":"/tools/marketing-email-signature-designer.html","c":"Productivity & Management"},{"t":"Email Signature Designer","u":"/tools/signature.html","c":"Design & Development"},{"t":"FAQ Schema Generator","u":"/tools/faq-schema-generator.html","c":"Productivity & Management"},{"t":"Facebook SEO & Visibility Checklist","u":"/tools/facebook-seo-checklist.html","c":"Marketing & SEO"},{"t":"Favicon Factory Pro","u":"/tools/favicon-generator.html","c":"Design & Development"},{"t":"Flashcard Master Pro","u":"/tools/flashcard-master.html","c":"Productivity & Management"},{"t":"Font Pairing Generator","u":"/tools/font-pairing-generator.html","c":"Design & Development"},{"t":"Free CSS Animation Generator: Create Random Animations Online (Dark Theme)","u":"/tools/random-css-animation-generator.html","c":"Design & Development"},{"t":"Freelance Rate Calculator","u":"/tools/rate.html","c":"Business & Finance"},{"t":"GST Calculator","u":"/tools/gst.html","c":"Business & Finance"},{"t":"Global Shipping Cost Comparator (Simulated)","u":"/tools/global-shipping-cost-comparator.html","c":"Business & Finance"},{"t":"Healthcare Practice Efficiency Calculator","u":"/tools/healthcare-practice-efficiency-calculator.html","c":"Business & Finance"},{"t":"Insightful Employee Cost Estimator","u":"/tools/employee-cost-estimator.html","c":"Business & Finance"},{"t":"Instagram Grid Planner","u":"/tools/instagram-grid-planner.html","c":"Marketing & SEO"},{"t":"Instagram SEO & Growth Checklist","u":"/tools/instagram-seo-checklist.html","c":"Marketing & SEO"},{"t":"Interest Coverage Ratio Checker","u":"/tools/interest-coverage-ratio-checker.html","c":"Business & Finance"},{"t":"Inventory Age Tracker","u":"/tools/inventory-age-tracker.html","c":"Business & Finance"},{"t":"Invoice Generator","u":"/tools/invoice.html","c":"Business & Finance"},{"t":"JSON Formatter Pro","u":"/tools/json-formatter.html","c":"Design & Development"},{"t":"JSON-LD Schema Builder","u":"/tools/schema.html","c":"Marketing & SEO"},{"t":"Keyword Permutation Mixer","u":"/tools/keywords.html","c":"Marketing & SEO"},{"t":"LinkedIn SEO Mastery Checklist","u":"/tools/linkedin-seo-mastery-checklist.html","c":"Marketing & SEO"},{"t":"Live Code Editor","u":"/tools/live-code-editor.html","c":"Design & Development"},{"t":"Loan Prepayment Calculator","u":"/tools/loan-prepayment-calculator.html","c":"Business & Finance"},{"t":"Logo Color Extractor","u":"/tools/logo-color-extractor.html","c":"Productivity & Management"},{"t":"Marketing ROI & CAC Calculator","u":"/tools/metrics.html","c":"Marketing & SEO"},{"t":"Meraki Business Loans - Loan Eligibility Calculator","u":"/tools/business-loans-eligibility-calculator.html","c":"Business & Finance"},{"t":"On-Page SEO Checklist","u":"/tools/audit.html","c":"Marketing & SEO"},{"t":"Overtime Cost Predictor","u":"/tools/overtime-cost-predictor.html","c":"Business & Finance"},{"t":"Pinterest SEO & Discoverability Checklist","u":"/tools/pinterest-seo-discoverability-checklist.html","c":"Marketing & SEO"},{"t":"Premium CSS Box Shadow Generator","u":"/tools/css-box-shadow-generator.html","c":"Design & Development"},{"t":"Premium CSS Clip-Path Maker","u":"/tools/css-clip-path-maker.html","c":"Design & Development"},{"t":"Premium Color Code Converter","u":"/tools/color-code-converter.html","c":"Design & Development"},{"t":"Premium Digital Whiteboard","u":"/tools/digital-whiteboard.html","c":"Productivity & Management"},{"t":"Premium Finance Dashboard","u":"/tools/personal-finance-dashboard.html","c":"Business & Finance"},{"t":"Premium Habit Tracker","u":"/tools/habit-tracker.html","c":"Productivity & Management"},{"t":"Premium Image to CSS Filter Converter","u":"/tools/image-to-css-filter-converter.html","c":"Design & Development"},{"t":"Premium Meme Template Generator - Pro Edition","u":"/tools/meme-template-generator.html","c":"Productivity & Management"},{"t":"Premium Pomodoro Timer","u":"/tools/pomodoro-timer-productivity-tracker.html","c":"Productivity & Management"},{"t":"Premium Project Plan Generator","u":"/tools/project-plan-generator.html","c":"Productivity & Management"},{"t":"Premium Resume Builder","u":"/tools/resume-builder.html","c":"Productivity & Management"},{"t":"Premium Size Converter Pro","u":"/tools/size-converter.html","c":"Productivity & Management"},{"t":"Premium Time Zone Converter","u":"/tools/time-zone-converter.html","c":"Productivity & Management"},{"t":"Proposal & Estimate Builder","u":"/tools/proposal.html","c":"Business & Finance"},{"t":"QR Code Studio","u":"/tools/qr-studio.html","c":"Marketing & SEO"},{"t":"Retail Business Loan Calculator","u":"/tools/retail-business-loan-calculator.html","c":"Business & Finance"},{"t":"Robots & LLMs Generator","u":"/tools/robots-llms.html","c":"Marketing & SEO"},{"t":"SERP Snippet Preview","u":"/tools/serp.html","c":"Marketing & SEO"},{"t":"Sales Commission Calculator","u":"/tools/commission.html","c":"Business & Finance"},{"t":"Smart Investment Calculator","u":"/tools/smart-investment-calculator.html","c":"Business & Finance"},{"t":"Twitter (X) SEO & Visibility Checklist","u":"/tools/twitter-x-seo-visibility-checklist.html","c":"Marketing & SEO"},{"t":"TypeMaster Pro","u":"/tools/typing-speed-test.html","c":"Productivity & Management"},{"t":"UTM Campaign Builder","u":"/tools/utm.html","c":"Marketing & SEO"},{"t":"Ultimate Google Business Profile (Local SEO) Checklist","u":"/tools/google-my-business-profile-local-seo-checklist.html","c":"Marketing & SEO"},{"t":"Ultimate Keyboard Shortcut Reference","u":"/tools/keyboard-shortcuts.html","c":"Productivity & Management"},{"t":"WhatsApp Direct Link Generator","u":"/tools/whatsapp.html","c":"Marketing & SEO"},{"t":"Working Capital Loan Calculator","u":"/tools/working-capital-loan-calculator.html","c":"Business & Finance"},{"t":"branded-bill-generator","u":"/tools/branded-bill-generator.html","c":"Productivity & Management"}];
+      var CORE_PAGES = [{"t":"About Shaynly & Founder Sivanandan N","u":"/about-us/","c":"Company","d":"Platform & Author Credentials"},{"t":"Contact Shaynly","u":"/contact-us/","c":"Company","d":"Inquiries & Collaborations"},{"t":"All 108+ Free Browser Tools Directory","u":"/tools/","c":"Utilities","d":"Zero-Backend Client Apps"},{"t":"HTML Site Directory (Full Archive)","u":"/site-map/","c":"Navigation","d":"Complete Chronological Index"},{"t":"Privacy Policy","u":"/privacy-policy/","c":"Legal","d":"Data & Cookie Governance"},{"t":"Terms and Conditions of Use","u":"/terms-and-conditions-of-use/","c":"Legal","d":"Usage Terms & Disclaimers"}];
+
+      var CAT_NAMES = {
+        marketing: 'Marketing & SEO',
+        management: 'Management',
+        technology: 'Technology & AI',
+        resources: 'Resources'
+      };
+
+      var ALL_ITEMS = []
+        .concat(ARTICLES.map(function (a) {
+          return { kind: a.c, badge: CAT_NAMES[a.c] || a.c, t: a.t, u: a.u, sub: a.d || 'Guide' };
+        }))
+        .concat(TOOLS.map(function (t) {
+          return { kind: 'tools', badge: 'Tool', toolCat: t.c, t: t.t, u: t.u, sub: t.c };
+        }))
+        .concat(CORE_PAGES.map(function (p) {
+          return { kind: 'core', badge: p.c, t: p.t, u: p.u, sub: p.d };
+        }));
+
+      var state = {
+        tab: 'all',
+        toolCat: 'all',
+        query: ''
+      };
+
+      var grid = document.getElementById('directoryGrid');
+      var countMeta = document.getElementById('explorerCountMeta');
+      var toolSubfilters = document.getElementById('toolSubfilters');
+      var explorerFilter = document.getElementById('explorerFilter');
+      var heroSearchInput = document.getElementById('heroSearchInput');
+
+      function setActiveTab(tab) {
+        state.tab = tab;
+        document.querySelectorAll('#explorerTabs .tab-btn').forEach(function (btn) {
+          var isAct = btn.getAttribute('data-tab') === tab;
+          btn.classList.toggle('is-active', isAct);
+          btn.setAttribute('aria-selected', String(isAct));
+        });
+        toolSubfilters.style.display = tab === 'tools' ? 'flex' : 'none';
+        renderDirectory();
+      }
+
+      function renderDirectory() {
+        var q = state.query.trim().toLowerCase();
+        var filtered = ALL_ITEMS.filter(function (item) {
+          if (state.tab !== 'all' && item.kind !== state.tab) return false;
+          if (state.tab === 'tools' && state.toolCat !== 'all' && item.toolCat !== state.toolCat) return false;
+          if (q) {
+            var hay = (item.t + ' ' + item.u + ' ' + item.sub + ' ' + item.badge).toLowerCase();
+            if (hay.indexOf(q) === -1) return false;
+          }
+          return true;
+        });
+
+        countMeta.textContent = 'Showing ' + filtered.length + ' of ' + ALL_ITEMS.length + ' URLs';
+        grid.innerHTML = '';
+
+        if (!filtered.length) {
+          var empty = document.createElement('div');
+          empty.style.cssText = 'grid-column:1/-1;text-align:center;padding:28px;color:var(--ink-3);font-size:14px;';
+          empty.textContent = 'No pages or tools matched "' + state.query + '". Try a broader keyword or switch tabs.';
+          grid.appendChild(empty);
+          return;
+        }
+
+        var frag = document.createDocumentFragment();
+        filtered.forEach(function (item) {
+          var a = document.createElement('a');
+          a.className = 'dir-item';
+          a.href = item.u;
+
+          var main = document.createElement('div');
+          main.className = 'dir-item-main';
+
+          var title = document.createElement('span');
+          title.className = 'dir-item-title';
+          title.textContent = item.t;
+
+          var meta = document.createElement('span');
+          meta.className = 'dir-item-meta';
+          meta.textContent = item.badge + ' • ' + item.sub + ' • ' + item.u;
+
+          var arrow = document.createElement('span');
+          arrow.className = 'dir-item-arrow';
+          arrow.textContent = 'Open →';
+
+          main.appendChild(title);
+          main.appendChild(meta);
+          a.appendChild(main);
+          a.appendChild(arrow);
+          frag.appendChild(a);
+        });
+        grid.appendChild(frag);
+      }
+
+      document.getElementById('explorerTabs').addEventListener('click', function (e) {
+        var btn = e.target.closest('[data-tab]');
+        if (!btn) return;
+        setActiveTab(btn.getAttribute('data-tab'));
+      });
+
+      document.querySelectorAll('[data-jump-tab]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var tab = btn.getAttribute('data-jump-tab');
+          state.query = '';
+          explorerFilter.value = '';
+          heroSearchInput.value = '';
+          setActiveTab(tab);
+          document.getElementById('site-explorer').scrollIntoView({ behavior: 'smooth', block: 'start' });
+        });
+      });
+
+      toolSubfilters.addEventListener('click', function (e) {
+        var btn = e.target.closest('[data-toolcat]');
+        if (!btn) return;
+        state.toolCat = btn.getAttribute('data-toolcat');
+        toolSubfilters.querySelectorAll('.subfilter-btn').forEach(function (b) {
+          b.classList.toggle('is-active', b.getAttribute('data-toolcat') === state.toolCat);
+        });
+        renderDirectory();
+      });
+
+      function syncQuery(val, scroll) {
+        state.query = val;
+        if (explorerFilter.value !== val) explorerFilter.value = val;
+        if (heroSearchInput.value !== val) heroSearchInput.value = val;
+        renderDirectory();
+        if (scroll) {
+          document.getElementById('site-explorer').scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      }
+
+      explorerFilter.addEventListener('input', function (e) { syncQuery(e.target.value, false); });
+      heroSearchInput.addEventListener('input', function (e) { syncQuery(e.target.value, false); });
+      document.getElementById('heroSearchForm').addEventListener('submit', function (e) {
+        e.preventDefault();
+        syncQuery(heroSearchInput.value, true);
+      });
+
+      // Respect ?q= URL parameter for WebSite SearchAction schema
+      try {
+        var params = new URLSearchParams(window.location.search);
+        var initQ = params.get('q');
+        if (initQ) syncQuery(initQ, false);
+        else renderDirectory();
+      } catch (err) {
+        renderDirectory();
+      }
+    })();
+  </script>
 </body>
 </html>
